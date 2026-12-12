@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Delete task · DevEstimate{% endblock %}
+{% block workspace_class %}workspace-new{% endblock %}
+{% block content %}
+<h1>Delete task?</h1>
+<section class="card delete-confirmation">
+  <h2>{{ t.description }}</h2>
+  <p>Click Confirm to permanently delete this task.</p>
+  {# Opening this page only previews the task. Confirm posts the deletion.
+     Cancel follows a link back to the detail page or the original History filter. -#}
+  <form class="delete-actions" method="post" action="{{ url_for('delete_task', task_id=t.id) }}">
+    <input type="hidden" name="status" value="{{ status|default('all') }}">
+    <a class="button button-secondary" href="{{ cancel_url }}">Cancel</a>
+    <button class="button button-danger" type="submit" name="confirm" value="delete">Confirm</button>
+  </form>
+</section>
+{% endblock %}

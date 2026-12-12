@@ -1,0 +1,7 @@
+test,method,tasks,median_error_min
+held-out assignees,Baseline: estimate only,48,0.000000
+held-out assignees,"SiP only, with description",48,3.220290
+held-out assignees,"Two steps, with description",48,2.796945
+time split,Baseline: estimate only,3,0.000000
+time split,"SiP only, with description",3,5.455123
+time split,"Two steps, with description",3,3.942029

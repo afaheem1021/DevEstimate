@@ -1,0 +1,200 @@
+{% extends "base.html" %}
+{% block title %}Prediction · DevEstimate{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ url_for('static', filename='forecast.css') }}">{% endblock %}
+
+{# Forecast differences use the prediction's display precision. Recorded outcomes
+   use a finer scale so small overruns and underruns are visible. -#}
+{% macro difference(value, estimate, comparison=false) -%}
+  {% set diff = value - estimate %}
+  <span class="forecast-delta {{ 'above' if diff > 0 else 'within' }}">
+    {%- if diff == 0 -%}On estimate
+    {%- else -%}{{ (diff|abs|minutes) if comparison else (diff|delta_minutes) }} min {{ 'over' if diff > 0 else 'under' }} estimate
+    {%- endif -%}
+  </span>
+{%- endmacro %}
+
+{% macro chance(value) -%}{{ '%.1f%%'|format(value * 100) }}{%- endmacro %}
+{% block content %}
+{# Render the values saved at submission. Older records may have only a probability.
+   A deleted match still counts toward the original adjustment, but its details are gone. -#}
+{% set has_minutes = t.general_minutes is not none %}
+{% set forecast_minutes = t.personal_minutes if t.personal_minutes is not none else t.general_minutes %}
+{% set original_matches = similar|length + removed_matches|default(0) %}
+<div class="forecast-page">
+  <div class="forecast-heading">
+    <div class="task-title-row">
+      <h1>{{ t.description }}</h1>
+      <a class="delete-link" href="{{ url_for('delete_task', task_id=t.id, origin='detail') }}">Delete task</a>
+    </div>
+  </div>
+
+  <div class="forecast-grid{% if not has_minutes %} legacy-grid{% endif %}">
+    <section class="card risk-card" aria-labelledby="risk-title">
+      <h2 id="risk-title">Chance of {% if t.estimate is not none %}exceeding {{ t.estimate|recorded_minutes }} min{% else %}overrun{% endif %}</h2>
+      <div class="risk-readout">
+        <p class="risk-number">{{ chance(t.prediction) }}</p>
+        <span class="risk-ring" style="--risk: {{ t.prediction * 100 }}%;" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    {% if has_minutes %}
+    <section class="card time-card" aria-labelledby="time-title">
+      <div class="metric-heading">
+        <h2 id="time-title">Predicted work time</h2>
+        {% if t.chance_source == 'estimate' %}<span class="forecast-delta above">Experimental</span>{% endif %}
+      </div>
+      <div class="time-readout">
+        <p class="time-number"><span id="forecast-minutes">{{ forecast_minutes|minutes }}</span> <small>min</small></p>
+        {% if t.estimate is not none %}{{ difference(forecast_minutes, t.estimate, true) }}{% endif %}
+      </div>
+    </section>
+    {% endif %}
+  </div>
+
+  <details class="forecast-details">
+    <summary>Prediction details{% if original_matches %} · {{ original_matches }} similar {{ 'task' if original_matches == 1 else 'tasks' }}{% endif %}</summary>
+    <div class="details-body">
+      <dl class="detail-facts">
+        {# Use the saved source because training can change which risk model the app uses. -#}
+        <div><dt>Overrun probability</dt><dd>
+        {% if not has_minutes %}Earlier model · Estimate and prior history
+        {% elif t.chance_source == 'estimate' %}Estimate-only model
+        {% elif t.chance_source == 'description' %}General model · Description and estimate
+        {% else %}Saved result · Source unavailable{% endif %}
+        </dd></div>
+        {% if t.estimate is none %}<div><dt>Estimate</dt><dd>Not recorded</dd></div>{% endif %}
+        {% if has_minutes %}
+        {% if not current_model %}<div><dt>Work time model</dt><dd>Earlier version</dd></div>{% endif %}
+        {# Subtract general minutes from the final minutes to explain the personal adjustment.
+           Both numbers belong to this saved prediction, even if the user has since retrained. -#}
+        <div><dt>Personal history</dt><dd>
+          {% if original_matches %}
+            {% set adjustment = forecast_minutes - t.general_minutes %}
+            {% if adjustment > 0 %}Added {{ adjustment|minutes }} min{% elif adjustment < 0 %}Reduced by {{ adjustment|abs|minutes }} min{% else %}No change{% endif %} · Adjustment accuracy untested
+          {% elif t.known_count %}No similar tasks when predicted.
+          {% else %}No personal history when predicted.{% endif %}
+        </dd></div>
+        {% endif %}
+      </dl>
+      {% if has_minutes and not original_matches and t.estimate is not none and t.estimate > 0 %}
+        {% set scale = [t.estimate, forecast_minutes]|max %}
+        <div class="time-comparison" aria-label="Estimate and prediction on the same scale">
+          <div><span>Estimate</span><span class="time-track" aria-hidden="true"><i style="width: {{ 100 * (t.estimate / scale) }}%"></i></span><b>{{ t.estimate|recorded_minutes }} min</b></div>
+          <div><span>Predicted</span><span class="time-track forecast-track" aria-hidden="true"><i style="width: {{ 100 * (forecast_minutes / scale) }}%"></i></span><b>{{ forecast_minutes|minutes }} min</b></div>
+        </div>
+      {% endif %}
+      {% if original_matches and has_minutes %}
+      {% if removed_matches %}
+      <p class="metric-note">{{ removed_matches }} matched {{ 'task has' if removed_matches == 1 else 'tasks have' }} since been deleted.</p>
+      {% endif %}
+      {% if similar %}
+      <ul class="matching-tasks">
+        {% for s in similar %}
+        <li>
+          <a href="{{ url_for('detail',task_id=s.id) }}">{{ s.description }}</a>
+          <p>Actual work time {{ s.actual|recorded_minutes }} min · Similarity {{ '%.2f'|format(s.similarity) }}</p>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% endif %}
+    </div>
+  </details>
+
+  {# A saved actual switches this panel from time entry to the recorded outcome.
+     Only eligible completed tasks can be added to the current personal layer. -#}
+  <section class="card actual-card" aria-labelledby="actual-title">
+    {% if t.actual is not none %}
+      <div class="actual-summary">
+        <h2 id="actual-title">Actual work time · {{ t.actual|recorded_minutes }} min</h2>
+        {% if t.estimate is not none %}{{ difference(t.actual, t.estimate) }}{% endif %}
+      </div>
+      <div class="feedback-status">
+        {% if t.practice %}<p>Practice task · Excluded from personal history.</p>
+        {% elif not current_model %}<p>Earlier model · Ineligible for personal retraining.</p>
+        {% elif t.in_personal %}<p class="included-status">Included in your personal layer</p>
+        {% else %}
+          <form method="post" action="{{ url_for('retrain') }}">
+            <input type="hidden" name="task_id" value="{{ t.id }}">
+            <button class="button button-secondary" type="submit">Retrain on my tasks</button>
+          </form>
+        {% endif %}
+      </div>
+    {% else %}
+      <h2 id="actual-title"><label for="actual">Actual work time <small>(exclude breaks)</small></label></h2>
+      <form method="post" action="{{ url_for('finish',task_id=t.id) }}" class="finish-form">
+        <div class="finish-controls">
+          <div class="unit-input">
+            <input name="actual" id="actual" type="number" step="any" min="0" max="10000000" required aria-describedby="actual-unit"
+                   {% if request.endpoint == 'finish' and error %}aria-invalid="true"{% endif %}
+                   value="{{ request.form.get('actual', '') if request.endpoint == 'finish' else '' }}">
+            <span id="actual-unit">min</span>
+          </div>
+          <button class="button" type="submit">Save time</button>
+        </div>
+        {% if not t.practice %}
+        <label class="practice-option"><input type="checkbox" name="practice" value="yes" {% if request.endpoint == 'finish' and request.form.get('practice') == 'yes' %}checked{% endif %}> <span class="practice-label">Practice task <small>(exclude from retraining)</small></span></label>
+        {% endif %}
+      </form>
+    {% endif %}
+  </section>
+
+  {# A failed risk request leaves the duration available for retry. Older tasks can
+     have a risk alone. Use these saved fields to offer only the missing step. -#}
+  {% set has_risk = t.forecast_value is not none %}
+  {% set ai_minutes = t.forecast_minutes|default(none) %}
+  {% set has_result = has_risk or ai_minutes is not none %}
+  {% set needs_risk = not has_risk and t.estimate is not none %}
+  {% set needs_request = ai_minutes is none or needs_risk %}
+  {% set separate_time = ai_minutes is not none and has_risk and t.minutes_response_id != t.forecast_response_id %}
+  <details id="openai-comparison" class="card forecast-disclosure openai-disclosure"
+           {% if compare_error or (has_result and request.args.get('comparison') == '1') %}open{% endif %}>
+    <summary>OpenAI comparison{% if has_result %}<span class="saved-flag">{{ 'Time saved' if needs_risk else 'Saved' }}</span>{% endif %}</summary>
+    <div class="disclosure-content">
+      {% if compare_error %}<p class="feedback error" role="alert">{{ error }}</p>{% endif %}
+      {% if has_result %}
+        <table class="comparison-table" aria-label="Saved task predictions">
+          <thead><tr><td></td><th scope="col">DevEstimate</th><th scope="col">OpenAI</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Overrun chance</th><td>{{ chance(t.prediction) }}</td><td data-field="openai-risk">{% if has_risk %}{{ chance(t.forecast_value) }}{% else %}<span class="missing-value">{{ 'Not recorded' if t.estimate is not none else 'No estimate' }}</span>{% endif %}</td></tr>
+            <tr>
+              <th scope="row">Predicted work time</th>
+              <td>{% if forecast_minutes is not none %}{{ forecast_minutes|minutes }} min{% else %}<span class="missing-value">Not recorded</span>{% endif %}</td>
+              <td data-field="openai-minutes">{% if ai_minutes is not none %}{{ ai_minutes|minutes }} min{% else %}<span class="missing-value">Not recorded</span>{% endif %}</td>
+            </tr>
+          </tbody>
+        </table>
+        {% if has_risk %}
+        <details class="comparison-note">
+          <summary>Why {{ chance(t.forecast_value) }}?</summary>
+          <p>{{ t.forecast_explanation }}</p>
+          <p class="metric-note">{{ t.forecast_model }}</p>
+          {% if t.minutes_blind and not t.risk_used_locked_minutes %}<p class="metric-note">Overrun chance was saved before the time estimate.</p>
+          {% elif not t.minutes_blind and ai_minutes is not none and t.estimate is not none %}<p class="metric-note">The earlier time request included your estimate.</p>{% endif %}
+        </details>
+        {% endif %}
+        {% if separate_time and not t.minutes_blind %}<p class="metric-note">Time estimated separately · {{ t.minutes_model }}</p>{% endif %}
+      {% endif %}
+      {% if needs_request and api_enabled %}
+        <form class="comparison-request" data-pending-label="Getting result…" method="post" action="{{ url_for('compare',task_id=t.id) }}">
+          {% if has_risk %}<input type="hidden" name="add_time" value="1">{% endif %}
+          <details class="comparison-note">
+            <summary id="shared-inputs">{% if ai_minutes is not none %}Uses your estimate and OpenAI’s saved time to assess risk.{% elif needs_risk %}OpenAI estimates time first, then receives your estimate for risk.{% else %}OpenAI estimates work time from your description.{% endif %}</summary>
+            <p>Shares your description{% if shared_tasks %} and {{ shared_tasks }} past {{ 'task' if shared_tasks == 1 else 'tasks' }} with estimated and actual times{% endif %} with OpenAI. Your DevEstimate result stays on this device.</p>
+          </details>
+          <button class="button compare-action" type="submit" aria-describedby="shared-inputs">{% if ai_minutes is not none %}Retry risk{% elif compare_error %}Retry{% elif has_risk or not needs_risk %}Get OpenAI time{% else %}Get OpenAI result{% endif %}</button>
+        </form>
+      {% elif needs_request %}
+        <p class="metric-note">Set <code>OPENAI_API_KEY</code> and restart to enable comparison.</p>
+      {% endif %}
+      {% if t.review_value is not none %}
+        <details class="old-review"><summary>Earlier review that used the local prediction</summary>
+          <p>{{ t.review_model }} · {{ chance(t.review_value) }} chance of exceeding your estimate</p>
+          <p>{{ t.review_explanation }}</p>
+        </details>
+      {% endif %}
+      {% if t.llm_value is not none %}<p class="metric-note">Earlier independent prediction from {{ t.llm_model }} · {{ chance(t.llm_value) }} chance of exceeding your estimate</p>{% endif %}
+    </div>
+  </details>
+</div>
+{% endblock %}

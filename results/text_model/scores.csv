@@ -1,0 +1,11 @@
+method,auc,brier,median_error_min,test
+Baseline: overall rate,0.433320,0.211004,,held-out assignees
+Baseline: estimate only,0.569714,0.208757,30.000000,held-out assignees
+"Two steps, no description",0.575974,0.208707,31.996975,held-out assignees
+"Two steps, with description",0.578345,0.207536,42.772518,held-out assignees
+"SiP only, with description",0.579161,0.207439,43.166622,held-out assignees
+Baseline: overall rate,0.500000,0.214878,,time split
+Baseline: estimate only,0.558889,0.214716,30.000000,time split
+"Two steps, no description",0.558889,0.214850,32.615180,time split
+"Two steps, with description",0.581263,0.212674,44.756263,time split
+"SiP only, with description",0.580723,0.212579,45.209887,time split

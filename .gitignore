@@ -1,0 +1,31 @@
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+.openai-api-key*
+*.pem
+*.key
+
+# Python, editor and OS files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/
+
+# Local history, downloads and generated training inputs
+*.sqlite*
+*.db
+*.db-*
+/data/*
+!/data/README.md
+!/data/synthetic_tasks.csv
+
+# Optional comparison run and separate class materials
+/results/sip_only_reference/
+/presentation/
+*.pptx

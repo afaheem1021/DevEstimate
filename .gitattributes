@@ -1,0 +1,3 @@
+# The fitted model stores the SHA-256 of the training CSV's exact bytes.
+data/synthetic_tasks.csv text eol=lf
+*.joblib binary

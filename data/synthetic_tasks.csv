@@ -1,0 +1,501 @@
+task_id,person_id,project_id,start_time,known_time,estimate_min,actual_min,description,category,subcategory,solo,overrun,source,split,generator_batch
+SYN-0001,,,,,2,3,The calendar says “1 events” for a single result. Use the existing singular string.,Development,content,1,1,llm_synthetic,train_only,frontend
+SYN-0002,,,,,9,8,Move the row of attachment thumbnails below the message when a support ticket is viewed in the narrow pane.,Development,layout,1,0,llm_synthetic,train_only,frontend
+SYN-0003,,,,,5,9,Switch the invitation email field to the email input type so the phone keyboard offers an @ key.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0004,,,,,4,6,The Admin breadcrumb in account details points back to the dashboard. Point it at the accounts list.,Development,navigation,1,1,llm_synthetic,train_only,frontend
+SYN-0005,,,,,10,14,"On printed concert tickets, render the venue's second address line only if it contains text.",Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0006,,,,,45,36,Add a compact comparison card for two selected plans using fields already supplied on the pricing page. Leave out feature rows where both plans have no value.,Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0007,,,,,11,15,Only show the overflow count on the avatar stack when someone is actually hidden.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0008,,,,,12,15,"If a user clears the display-name field, use the existing required-field error under that input.",Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0009,,,,,5,5,Stop the currency selector from taking focus when the pricing page opens.,Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0010,,,,,60,55,A resized chart looks clipped after its dashboard panel is collapsed and reopened. Connect the chart's existing resize method to visible size changes and check repeated toggles.,Development,browser,1,0,llm_synthetic,train_only,frontend
+SYN-0011,,,,,10,17,"When the release notes are filtered to drafts, have “Clear filters” return to the unfiltered notes list.",Development,navigation,1,1,llm_synthetic,train_only,frontend
+SYN-0012,,,,,75,103,Support dragging a calendar entry between days in week view using the existing move action. Handle a rejected move by restoring the entry and announcing the error.,Development,interactions,1,1,llm_synthetic,train_only,frontend
+SYN-0013,,,,,10,15,"For “Move up” on a playlist item, include the track title in the button's accessible name.",Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0014,,,,,60,47,"The table of contents opens as a drawer on narrow screens. Use our dialog component to manage focus, label the drawer, and return to the invoking heading link on close.",Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0015,,,,,90,116,"When the user returns to a partially filled registration form via browser Back, the restored fields can disagree with the visible steps. Reconcile the step display after a page-cache restore and exercise the return path.",Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0016,,,,,35,32,"When closing the annotation editor with unsaved highlights, route the close button and Escape through the same discard dialog. Add coverage for returning to the draft.",Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0017,,,,,1,1,Fix “Reciept” in the order history column heading.,Development,content,1,0,llm_synthetic,train_only,frontend
+SYN-0018,,,,,6,7,Make the invoice reference a text input so pasting a value like 000842 preserves the zeros.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0019,,,,,7,7,"Omit the Previous link on page one of the community directory, including its empty wrapper.",Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0020,,,,,6,8,"On the code sample page, use the existing selection color for highlighted lines in the dark theme.",Development,theming,1,1,llm_synthetic,train_only,frontend
+SYN-0021,,,,,8,6,Use the theme's code background for inline snippets in the comment preview too.,Development,theming,1,0,llm_synthetic,train_only,frontend
+SYN-0022,,,,,3,4,Replace the star beside archived recipes with the archive icon from our component set.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0023,,,,,10,12,Trim the coupon field on blur without stripping spaces from the code while someone is still typing.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0024,,,,,7,5,A failed transfer reads “Failed Failed” in the list. Let the status badge supply the row's visible status text.,Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0025,,,,,15,18,"Add a component test for the sort cycle on the employee table, including the return to the default order.",Development,tables,1,1,llm_synthetic,train_only,frontend
+SYN-0026,,,,,5,4,Right-align the amounts in the expense summary with the line items below.,Development,layout,1,0,llm_synthetic,train_only,frontend
+SYN-0027,,,,,7,6,The help-center link in About opens over the app. Give it the external-link icon and new-tab behavior already used for the support link.,Development,browser,1,0,llm_synthetic,train_only,frontend
+SYN-0028,,,,,9,6,Apply the existing short date formatter to “Last contacted” in the leads list.,Development,tables,1,0,llm_synthetic,train_only,frontend
+SYN-0029,,,,,4,3,The workspace avatar opens a switcher. Give it the same hand cursor as the adjacent workspace name.,Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0030,,,,,60,65,"Offer a table for the poll results chart using the same result array. Give every answer its own labeled row and percentage, including answers tied for the same share.",Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0031,,,,,6,5,Stop the clear icon in the tag input from acting as the form's submit button.,Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0032,,,,,4,5,Use tabular numerals for the stopwatch in the practice session header.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0033,,,,,30,47,Following a footnote link in the reader puts the note under the pinned header. Account for the header on both reader layouts.,Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0034,,,,,13,22,“Filter by type” needs to expose the selected option to assistive tech in the existing listbox component.,Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0035,,,,,10,8,Move the unit “kilograms” into the weight field's accessible description so the label stays short.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0036,,,,,8,11,Use the error placeholder from the full gallery when a thumbnail fails to load in the carousel.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0037,,,,,55,72,Allow individual columns to be hidden in the equipment table through the existing column menu. Keep the asset name visible and use the app's saved-view preferences.,Development,tables,1,1,llm_synthetic,train_only,frontend
+SYN-0038,,,,,16,13,"Add keyboard shortcuts for previous and next photo in the lightbox, using the existing handler that ignores keys typed in the caption field.",Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0039,,,,,18,15,"In the invoice filter panel, return focus to the filter toggle after a keyboard user activates Apply.",Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0040,,,,,4,3,Use an h2 for “Your devices” in account settings so it sits at the same level as “Sign-in history”.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0041,,,,,9,7,"I picked a September departure, but the empty return-date picker opened on June. Start it in the selected departure month.",Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0042,,,,,4,6,Use the foreground-on-accent token for text inside the selected plan pill.,Development,theming,1,1,llm_synthetic,train_only,frontend
+SYN-0043,,,,,45,51,Add “Use a different billing contact” to the renewal dialog. Hook the existing contact picker into its payload and cover toggling back to the account contact.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0044,,,,,40,64,The profile photo crop preview can disagree with the final crop on a portrait image. Use the source image dimensions in the preview and cover portrait and landscape fixtures.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0045,,,,,30,28,Cover dragging a task to the top of its current group in the UI tests. The test harness already has sortable-list helpers.,Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0046,,,,,20,24,Preserve both selected contact methods when a validation error sends the account wizard back to the preferences step.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0047,,,,,7,6,Set aria-current to step on the active item in the four-step enrollment header.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0048,,,,,30,45,Make the image hotspot editor's existing Remove action reachable by keyboard for each hotspot and check the resulting tab order.,Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0049,,,,,14,23,Preserve the current sort parameter in the Next page link on the public events catalog.,Development,navigation,1,1,llm_synthetic,train_only,frontend
+SYN-0050,,,,,14,19,"In the handbook tree, a direct link to a nested article should mark its parent section as open on first render.",Development,navigation,1,1,llm_synthetic,train_only,frontend
+SYN-0051,,,,,14,13,Render the daily sales chart's currency units in its accompanying data table.,Development,tables,1,0,llm_synthetic,train_only,frontend
+SYN-0052,,,,,90,124,Allow a draft order's line items to be reordered in the editor using the existing ordered payload. Keep field errors tied to their original items after a move and cover saving the result.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0053,,,,,3,3,Replace the placeholder “Lorem ipsum” in the empty bookmark list with the approved copy “Bookmarks appear here.”,Development,content,1,0,llm_synthetic,train_only,frontend
+SYN-0054,,,,,3,2,Use the standard warning color token for the expiring membership badge.,Development,theming,1,0,llm_synthetic,train_only,frontend
+SYN-0055,,,,,12,20,Use the existing localized page-title helper for the client-side route to a saved search.,Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0056,,,,,4,7,Use the existing website favicon on the standalone print preview route.,Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0057,,,,,30,41,I can choose a transcript language by mouse but can't move through the open menu with the keyboard. Use the player's existing arrow-key and Escape behavior.,Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0058,,,,,5,4,Use the outlined bookmark icon for unsaved articles in the compact feed.,Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0059,,,,,5,3,Break the long policy URL when the sign-up panel narrows. It currently pushes the panel past the viewport.,Development,layout,1,0,llm_synthetic,train_only,frontend
+SYN-0060,,,,,7,10,The mute button's icon stays gray in its selected state. Have it inherit the button's foreground color.,Development,theming,1,1,llm_synthetic,train_only,frontend
+SYN-0061,,,,,6,6,Add the missing inline spacing between the email icon and the “Contact owner” text in supplier details.,Development,layout,1,0,llm_synthetic,train_only,frontend
+SYN-0062,,,,,12,14,Prefill the new contact's company field from the company detail page when the user opens Add contact there.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0063,,,,,10,16,Put the “Jump to comments” link before the sticky article toolbar in the tab order.,Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0064,,,,,9,11,Center the empty-state illustration in the assets pane when the inspector is docked.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0065,,,,,13,15,Have the file tile show a generic file icon for files with an unrecognized extension.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0066,,,,,9,12,Keep the audio player's volume tooltip open while its slider has keyboard focus.,Development,interactions,1,1,llm_synthetic,train_only,frontend
+SYN-0067,,,,,3,4,Use the invoices tab as the target of the “See all invoices” link on the billing card.,Development,navigation,1,1,llm_synthetic,train_only,frontend
+SYN-0068,,,,,8,12,Clicking the note author's avatar should use the same profile popover as clicking the author's name.,Development,interactions,1,1,llm_synthetic,train_only,frontend
+SYN-0069,,,,,8,10,Use the uploader's accepted extensions to populate the hint below the drop zone; the current hint still lists GIF.,Development,content,1,1,llm_synthetic,train_only,frontend
+SYN-0070,,,,,6,4,"In the empty activity timeline, use the member's display name instead of the account ID.",Development,content,1,0,llm_synthetic,train_only,frontend
+SYN-0071,,,,,12,12,"In the nickname editor, disable Save if the only change is whitespace around the stored nickname.",Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0072,,,,,20,18,A saved recipe can have no photo and no author avatar. Make the recommendation card render both appropriate fallbacks together.,Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0073,,,,,25,40,Selecting a template fills in a message body and resets its subject. Preserve a subject the user has already edited.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0074,,,,,4,4,Set the team size input's minimum to one in the onboarding form.,Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0075,,,,,11,11,"Our week starts on Monday in the scheduling grid, but the mini calendar's headings start on Sunday. Read the same account preference for both.",Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0076,,,,,3,5,Use the small spinner variant inside the inline retry button.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0077,,,,,30,35,Support the long German translations in the month picker header. Keep the navigation arrows reachable in the compact sidebar.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0078,,,,,25,38,Firefox adds a blank final sheet when printing an invoice with a single line item. Trace the print layout and fix that case.,Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0079,,,,,4,10,Cap the thumbnail in the attachment popover at its intrinsic width. Small images look blurry when stretched.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0080,,,,,25,22,"Add a readonly presentation of the dietary preferences field for completed bookings, reusing the selected options from edit mode.",Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0081,,,,,20,21,Add a retry action to the failed preview pane for a single uploaded logo. Reuse the file's existing preview request.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0082,,,,,8,14,Let the dashboard's welcome text wrap above the date on phone widths. Today the date overlaps the last word.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0083,,,,,3,3,The video transcript link still points to the retired help anchor. Use the transcript section on the current captions page.,Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0084,,,,,25,32,Announce the result count after the user applies topic filters in the lesson finder. Avoid repeating it when focus moves through the results.,Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0085,,,,,5,6,Disable autocapitalization on the case-sensitive invite code field.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0086,,,,,2,2,Use sentence case for “Manage Notifications” in the profile menu.,Development,content,1,0,llm_synthetic,train_only,frontend
+SYN-0087,,,,,3,2,The sidebar link to saved views still says “Filters”. Change its label to “Saved views”.,Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0088,,,,,65,86,The report paginator overflows a narrow pane. Collapse distant page numbers into ellipses while keeping first and last page reachable.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0089,,,,,10,9,Copy the displayed ticket ID without the leading number sign when the copy icon is pressed.,Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0090,,,,,25,18,Add a reduced-motion treatment to the expandable balance chart using the app's motion preference hook.,Development,theming,1,0,llm_synthetic,train_only,frontend
+SYN-0091,,,,,8,8,Use the row's display currency for refund amounts in the charge history.,Development,tables,1,0,llm_synthetic,train_only,frontend
+SYN-0092,,,,,12,9,The “Back to collection” link on a shared photo opens the owner's library. Use the collection ID from the page.,Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0093,,,,,24,31,Show all-day reservations in the schedule card without start and end times. Timed reservations should keep the existing presentation.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0094,,,,,18,21,Add an accessible list view of the weekly availability graphic using the daily labels already present in the component.,Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0095,,,,,3,5,Align the download icon with the text baseline on the tickets page.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0096,,,,,7,5,Reviewer chips render a broken image when the photo URL is blank. Fall back to the initials avatar.,Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0097,,,,,8,13,Exclude the sticky feedback tab from the page printout using the app's print stylesheet.,Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0098,,,,,4,7,"Opening Help from the draft editor should use a new tab, like the adjacent keyboard guide link.",Development,navigation,1,1,llm_synthetic,train_only,frontend
+SYN-0099,,,,,35,29,"Update the board's priority markers to use an icon as well as color, borrowing icons from the issue detail page. Check each priority in the two supported themes.",Development,theming,1,0,llm_synthetic,train_only,frontend
+SYN-0100,,,,,40,44,Open a service outage from the status timeline in a detail panel with a shareable URL. A direct visit should still render the timeline behind the panel.,Development,navigation,1,1,llm_synthetic,train_only,frontend
+SYN-0101,,,,,12,14,"Open the bookmark color menu, dismiss the editor, then reopen the editor. The color menu should start closed.",Development,interactions,1,1,llm_synthetic,train_only,frontend
+SYN-0102,,,,,7,9,Set autocomplete to “billing postal-code” on the billing postal code input in the payment dialog.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0103,,,,,14,12,"Dismiss the emoji picker after somebody picks a reaction using the keyboard, matching a mouse click.",Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0104,,,,,5,8,Set the tax ID input's spellcheck attribute to false. Safari underlines several of our example IDs.,Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0105,,,,,12,16,Put the unread indicator beside the conversation name. It gets pushed outside the card for very long names.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0106,,,,,12,10,Show the existing totals footer on filtered timesheets even when the result contains just one entry.,Development,tables,1,0,llm_synthetic,train_only,frontend
+SYN-0107,,,,,10,8,"On the checkout receipt, use “Pickup location” for pickup orders and keep “Delivery address” for deliveries.",Development,content,1,0,llm_synthetic,train_only,frontend
+SYN-0108,,,,,5,4,“Save category” should be the primary button in the category editor. It currently uses the secondary variant.,Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0109,,,,,35,42,Move the report builder's preview beside its settings on wide screens. Preserve a single reading order and keep the settings usable at the existing narrow breakpoint.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0110,,,,,4,4,Mark the magnifier SVG inside the already-labelled Search button as decorative.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0111,,,,,9,13,"In the approvals table, hide the row action separator when “View details” is the only available action.",Development,tables,1,1,llm_synthetic,train_only,frontend
+SYN-0112,,,,,22,29,The saved-search picker shows an obsolete “no searches” message while the list is loading. Render loading and empty as separate states.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0113,,,,,9,8,Render zero costs with the currency formatter. The budget table currently treats zero as an empty cell.,Development,tables,1,0,llm_synthetic,train_only,frontend
+SYN-0114,,,,,11,9,In the publishing dialog show the document's saved title in place of the internal slug.,Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0115,,,,,55,52,Persist the handbook's expanded sections when following internal article links within a workspace. Start with the new workspace's tree after a workspace switch.,Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0116,,,,,60,77,Group the reimbursement table by employee using a collapsible row header. Totals should include hidden rows and work with the existing currency filter.,Development,tables,1,1,llm_synthetic,train_only,frontend
+SYN-0117,,,,,30,34,Update the orders table to show the store's existing timestamp formatting in the cell and the full value on hover and keyboard focus.,Development,tables,1,1,llm_synthetic,train_only,frontend
+SYN-0118,,,,,10,8,Hide the video duration on live streams in the channel header. It currently shows 0:00.,Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0119,,,,,8,8,The author byline wraps underneath the avatar for long names. Keep both lines in the text column on article cards.,Development,layout,1,0,llm_synthetic,train_only,frontend
+SYN-0120,,,,,50,39,Put a sparkline next to each of the four weekly measures on the project summary. Reuse the existing sparkline and show a value for measures with just one sample.,Development,components,1,0,llm_synthetic,train_only,frontend
+SYN-0121,,,,,20,26,Editing an attendee bag count from 2 to 0 works until the form reopens. Fix the initialization path and cover zero in the form test.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0122,,,,,2,4,A missing movie rating currently displays as 0. Use the same dash as the detail view for a missing score.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0123,,,,,28,25,Wire the existing unsaved-changes dialog to switching tabs in the campaign editor. Canceling should leave the current tab selected.,Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0124,,,,,10,9,Reserve enough room for the full “Out of stock” badge on the product tile when the title runs long.,Development,layout,1,0,llm_synthetic,train_only,frontend
+SYN-0125,,,,,45,49,"Loading a second page of clients replaces the trainer dashboard's entire list. Append the new entries, keep focus on Load more, and announce the added count.",Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0126,,,,,10,14,Reuse the “Private” badge from the project header next to private projects in the switcher.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0127,,,,,11,9,Match the calendar weekday header's high-contrast colors to the rest of the date picker.,Development,theming,1,0,llm_synthetic,train_only,frontend
+SYN-0128,,,,,4,2,A screen reader reads out the confetti image's filename after checkout. Mark the celebration image as decorative.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0129,,,,,1,2,Remove the duplicated “to” in the password reset confirmation.,Development,content,1,1,llm_synthetic,train_only,frontend
+SYN-0130,,,,,8,9,The colored strip on an alert ends before its wrapped message. Stretch it to the alert's full height.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0131,,,,,5,6,Mark “Middle initial” as optional using the hint pattern already in the passenger form.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0132,,,,,20,17,Undo for removing a shopping-list item should restore it to its original spot. Use the index the list action already receives.,Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0133,,,,,8,7,Announce the active cover's caption when the enlarged image dialog opens in the album browser.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0134,,,,,15,16,Some attachment file-type icons disappear in high-contrast mode. Use the existing high-contrast foreground and background styles for each file type.,Development,theming,1,1,llm_synthetic,train_only,frontend
+SYN-0135,,,,,70,93,Make the project's side-by-side text diff usable in a narrow pane by switching to the existing unified renderer. Preserve the anchor when changing views.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0136,,,,,20,30,“Same as shipping” copies the address but leaves a stale billing error visible. Revalidate the affected group after the copy.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0137,,,,,8,10,Include the calendar's configured time zone in the header above the appointment slots.,Development,content,1,1,llm_synthetic,train_only,frontend
+SYN-0138,,,,,15,12,The agenda toolbar runs off screen between tablet and desktop widths. Let the trailing actions wrap without splitting a button label.,Development,layout,1,0,llm_synthetic,train_only,frontend
+SYN-0139,,,,,24,39,Clicking the heading in the version column orders v10 before v2. Use the existing version comparator and add examples to the table tests.,Development,tables,1,1,llm_synthetic,train_only,frontend
+SYN-0140,,,,,80,64,"Let a keyboard user reorder checklist items with the existing move commands. Keep focus on the moved item and announce its position after each move, including moves to the first or last slot.",Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0141,,,,,10,7,The selected label is hard to read on a dark board. Apply the existing selected-chip styles used in the inbox.,Development,theming,1,0,llm_synthetic,train_only,frontend
+SYN-0142,,,,,5,6,Remove the extra left inset from the first chip in the filter strip on the book catalog.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0143,,,,,2,2,"Change the optional second address line hint to “Apartment, suite, etc.” in the shipping form.",Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0144,,,,,25,20,I filtered the location directory to bike parking. Opening a location and using its breadcrumb dropped that filter. Carry the query through the round trip.,Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0145,,,,,50,61,"In the shift editor, show an inline conflict from the existing save response on the affected day and keep the other edited shifts intact for resubmission.",Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0146,,,,,2,2,Make the label above the street field say “Street address” in the billing dialog.,Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0147,,,,,5,4,"The budget summary reads “1,250USD”. Restore the space between the amount and the currency code.",Development,layout,1,0,llm_synthetic,train_only,frontend
+SYN-0148,,,,,13,11,Add the existing descriptive text for each export format to its radio button's accessible description.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0149,,,,,14,26,A click on the order number link also expands the containing row. Keep expansion on the row's own control.,Development,interactions,1,1,llm_synthetic,train_only,frontend
+SYN-0150,,,,,5,7,Associate the font-size dropdown with its visible label using the existing control ID.,Development,accessibility,1,1,llm_synthetic,train_only,frontend
+SYN-0151,,,,,40,34,Teach the activity page to read its date range from the URL and update the URL on Apply. Check reload and back navigation against the existing range presets.,Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0152,,,,,5,5,Use the shared border token for the divider between the report title and its actions.,Development,theming,1,0,llm_synthetic,train_only,frontend
+SYN-0153,,,,,10,12,Change the seating chart's add-row form to reject a row label containing only whitespace.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0154,,,,,12,19,Keep the active Billing sublink highlighted when an invoice detail panel is open.,Development,navigation,1,1,llm_synthetic,train_only,frontend
+SYN-0155,,,,,22,20,"If the address rules say the new country does not use a province, hide that field and clear any province carried over from the old address.",Development,forms,1,0,llm_synthetic,train_only,frontend
+SYN-0156,,,,,3,3,The invoice preview's close icon is announced as “button”. Give it the accessible name “Close invoice preview”.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0157,,,,,10,10,Include the player title in the accessible name of each chapter skip link on course pages that contain two players.,Development,accessibility,1,0,llm_synthetic,train_only,frontend
+SYN-0158,,,,,75,89,The audio lesson resumes twice after someone navigates away and comes back. Trace player teardown on route changes and cover repeated visits in the existing player suite.,Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0159,,,,,15,12,Keep the selected lesson visible in the scrollable course outline on initial load when opening a direct lesson link.,Development,navigation,1,0,llm_synthetic,train_only,frontend
+SYN-0160,,,,,18,23,An empty album offers to clear filters even with no filter set. Give empty albums an Add photos action and keep Clear filters for a search with no matches.,Development,components,1,1,llm_synthetic,train_only,frontend
+SYN-0161,,,,,10,13,Display the password length rule under the new-password field on the change-password screen using the existing hint.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0162,,,,,13,17,Clear the unread-only checkbox when the user selects the “All conversations” preset in the inbox.,Development,interactions,1,1,llm_synthetic,train_only,frontend
+SYN-0163,,,,,15,24,Keep the desk-reservation map key visible when a tall floor plan is scrolled inside the detail pane.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0164,,,,,13,18,"In the print view for packing slips, keep the barcode and its caption on the same sheet.",Development,browser,1,1,llm_synthetic,train_only,frontend
+SYN-0165,,,,,20,19,Apply a landscape print layout to the seating chart export while respecting the chart's existing page margins.,Development,browser,1,0,llm_synthetic,train_only,frontend
+SYN-0166,,,,,15,16,Tapping inventory search in iPhone Safari zooms in on the whole page. Use the mobile receiving screen’s existing 16px input style on that field.,Development,layout,1,1,llm_synthetic,train_only,frontend
+SYN-0167,,,,,45,56,The subscription change dialog loses the selected plan if the price preview fails. Keep the draft selection through retry and cover the failed-preview path.,Development,forms,1,1,llm_synthetic,train_only,frontend
+SYN-0168,,,,,20,14,Clicking a selected contact row should collapse its preview and keep the row selected for the toolbar actions.,Development,interactions,1,0,llm_synthetic,train_only,frontend
+SYN-0169,,,,,3,4,The empty itinerary response should say “No stops yet” in its existing message field.,Development,API responses,1,1,llm_synthetic,train_only,services
+SYN-0170,,,,,4,4,Capitalize ISBN in the header of the book list download.,Development,Text export,1,0,llm_synthetic,train_only,services
+SYN-0171,,,,,5,7,"Books by the same author change places on refresh. Within each author, sort by title and use the book ID to break ties.",Development,Catalog search,1,1,llm_synthetic,train_only,services
+SYN-0172,,,,,2,1,The sample contacts import specifies comma twice. Remove the redundant delimiter setting.,Development,Import settings,1,0,llm_synthetic,train_only,services
+SYN-0173,,,,,5,4,Register satin in the materials endpoint's existing list of accepted finishes.,Development,API validation,1,0,llm_synthetic,train_only,services
+SYN-0174,,,,,3,5,Rename the calendar feed produced for the rehearsal room from “Bookings” to “Rehearsals”.,Development,Calendar feeds,1,1,llm_synthetic,train_only,services
+SYN-0175,,,,,4,3,A shipment note with just tabs and spaces should take the same path as an empty note.,Development,Data cleanup,1,0,llm_synthetic,train_only,services
+SYN-0176,,,,,5,9,One amount column in the invoice spreadsheet still carries the old “VAT incl.” label. Change it to “Gross”.,Development,Invoice export,1,1,llm_synthetic,train_only,services
+SYN-0177,,,,,1,2,The seeded grocery shelf has “safforn” in the canned spices list. Correct the spelling.,Development,Fixture data,1,1,llm_synthetic,train_only,services
+SYN-0178,,,,,4,5,Cap each thumbnail worker batch at twenty photos in the job settings.,Development,Job settings,1,1,llm_synthetic,train_only,services
+SYN-0179,,,,,3,3,Remove the exclamation point from the membership renewal endpoint's success text.,Development,API responses,1,0,llm_synthetic,train_only,services
+SYN-0180,,,,,5,6,Archived dye lots should come last in the stockroom query. The archived flag is already selected.,Development,Database queries,1,1,llm_synthetic,train_only,services
+SYN-0181,,,,,4,2,Use the stored bakery display name for the sender label on pickup reminders.,Development,Notifications,1,0,llm_synthetic,train_only,services
+SYN-0182,,,,,5,5,Advertise the podcast's language as en-GB in its feed settings.,Development,Feed metadata,1,0,llm_synthetic,train_only,services
+SYN-0183,,,,,3,4,The blank-file message calls the uploaded roster a spreadsheet even for CSV. Use “roster file” there.,Development,Import messages,1,1,llm_synthetic,train_only,services
+SYN-0184,,,,,4,6,Drop the per-cycle “nothing due” line from the nightly digest worker.,Development,Job logging,1,1,llm_synthetic,train_only,services
+SYN-0185,,,,,2,2,Choose “volunteers” as the default basename in the shift roster download.,Development,Export settings,1,0,llm_synthetic,train_only,services
+SYN-0186,,,,,5,4,New sketchbooks should start with the existing dotted paper preset.,Development,Service defaults,1,0,llm_synthetic,train_only,services
+SYN-0187,,,,,5,12,Strip the trailing slash from the help link built by the returns service.,Development,API formatting,1,1,llm_synthetic,train_only,services
+SYN-0188,,,,,2,2,Change the sample florist's phone extension from 212 to 204 in the demonstration dataset.,Development,Seed data,1,0,llm_synthetic,train_only,services
+SYN-0189,,,,,4,5,Register the .tab suffix beside .tsv in the local importer's file-type map.,Development,Parser settings,1,1,llm_synthetic,train_only,services
+SYN-0190,,,,,5,6,Packing summaries read “1 items”. Use the existing singular label for that case.,Development,Quantity display,1,1,llm_synthetic,train_only,services
+SYN-0191,,,,,4,3,Rename notes.txt to reading-notes.txt in the classroom archive manifest.,Development,Archive export,1,0,llm_synthetic,train_only,services
+SYN-0192,,,,,5,5,The radius validator mentions miles even though it accepts kilometers. Fix its error message.,Development,Validation text,1,0,llm_synthetic,train_only,services
+SYN-0193,,,,,2,3,Move “Miniatures” above “Scenery” in the catalog service's fixed list of collections.,Development,Catalog metadata,1,1,llm_synthetic,train_only,services
+SYN-0194,,,,,5,7,Increase the public gallery endpoint's configured page-size cap from 40 entries to 60.,Development,Request limits,1,1,llm_synthetic,train_only,services
+SYN-0195,,,,,3,3,Change the preview text for the certificate email to “Your course certificate is ready”.,Development,Mail templates,1,0,llm_synthetic,train_only,services
+SYN-0196,,,,,4,6,One built-in theatre seat is listed as row zero. Change its label to row A in the venue fixture.,Development,Data fixtures,1,1,llm_synthetic,train_only,services
+SYN-0197,,,,,5,4,Expose the already-loaded locker number in the parcel pickup response.,Development,API serialization,1,0,llm_synthetic,train_only,services
+SYN-0198,,,,,3,2,Use a lowercase .gpx extension for saved trail exports.,Development,File names,1,0,llm_synthetic,train_only,services
+SYN-0199,,,,,5,10,The shelf audit sheet includes decommissioned shelves. Exclude that existing status from its source query.,Development,Report filters,1,1,llm_synthetic,train_only,services
+SYN-0200,,,,,4,4,Use “Playlist duplicated” for the activity entry produced when a user copies a mix.,Development,Activity history,1,0,llm_synthetic,train_only,services
+SYN-0201,,,,,2,1,Switch the default clock style in the printed route summary to the existing 24-hour format.,Development,Time formats,1,0,llm_synthetic,train_only,services
+SYN-0202,,,,,5,6,Show an empty breed cell in the animal roster's example CSV. It currently contains the literal word null.,Development,Import defaults,1,1,llm_synthetic,train_only,services
+SYN-0203,,,,,4,3,"The trail endpoint returns walking distance in meters, but its schema example labels it in kilometers. Fix the example unit.",Development,API metadata,1,0,llm_synthetic,train_only,services
+SYN-0204,,,,,5,7,Trim leading spaces from the label supplied to createPalette before saving it.,Development,Text normalization,1,1,llm_synthetic,train_only,services
+SYN-0205,,,,,3,2,The courier quote request still uses the training depot's postcode as its fallback. Use the configured shop postcode.,Development,Delivery settings,1,0,llm_synthetic,train_only,services
+SYN-0206,,,,,4,4,Send text/markdown as the media type for a single exported journal entry.,Development,File metadata,1,0,llm_synthetic,train_only,services
+SYN-0207,,,,,5,5,Treat the parcel partner's “ready_for_collection” value as our existing “at depot” state.,Development,Status mapping,1,0,llm_synthetic,train_only,services
+SYN-0208,,,,,3,4,Add the word “draft” to the subject of the estimate preview email.,Development,Email subjects,1,1,llm_synthetic,train_only,services
+SYN-0209,,,,,8,6,Ignore a UTF-8 byte order mark when reading the first header in a supplier price file.,Development,CSV import,1,0,llm_synthetic,train_only,services
+SYN-0210,,,,,12,16,An empty binder shows up with one page in the binder list. Fix the count in the existing left join.,Development,Database queries,1,1,llm_synthetic,train_only,services
+SYN-0211,,,,,10,8,"Reject a lesson booking whose end date precedes the start date, using the same error shape as the other booking checks.",Development,API validation,1,0,llm_synthetic,train_only,services
+SYN-0212,,,,,6,7,Include the original suffix when naming an attachment downloaded from a pen-pal letter.,Development,File delivery,1,1,llm_synthetic,train_only,services
+SYN-0213,,,,,14,22,Escape commas and semicolons in recital names before writing the calendar summary field.,Development,Calendar export,1,1,llm_synthetic,train_only,services
+SYN-0214,,,,,9,7,The pantry service measures vanilla in teaspoons. Add tablespoons to its existing conversion map.,Development,Unit conversion,1,0,llm_synthetic,train_only,services
+SYN-0215,,,,,10,10,Permit negative elevation values in the hiking log importer. Sea-level readings must keep their usual meaning.,Development,Geodata import,1,0,llm_synthetic,train_only,services
+SYN-0216,,,,,7,9,Return an empty reviews list for a new sewing pattern instead of omitting the property.,Development,Service responses,1,1,llm_synthetic,train_only,services
+SYN-0217,,,,,12,11,Include the reservation reference in the plain-text version of the ceramics class confirmation.,Development,Mail templates,1,0,llm_synthetic,train_only,services
+SYN-0218,,,,,8,12,Keep leading zeroes on crate labels when converting the packing manifest to JSON.,Development,Data cleanup,1,1,llm_synthetic,train_only,services
+SYN-0219,,,,,13,18,Add optional minimum and maximum vase-life filters to the flower catalog endpoint. Match the bounds inclusively against the indexed vase_life_days field.,Development,API filtering,1,1,llm_synthetic,train_only,services
+SYN-0220,,,,,10,8,"When receiving stock without a delivery note, leave the saved note reference empty instead of writing the string “None”.",Development,Inventory,1,0,llm_synthetic,train_only,services
+SYN-0221,,,,,12,15,Image attachments on a postcard are going to the document preview queue. Route them through the existing photo preview job.,Development,Job routing,1,1,llm_synthetic,train_only,services
+SYN-0222,,,,,8,7,Names such as draft.v2.stl lose the v2 on export. Strip only the last extension when deriving the model title.,Development,Filename handling,1,0,llm_synthetic,train_only,services
+SYN-0223,,,,,9,9,Support the yarn supplier's “DK / light” spelling in the existing weight lookup.,Development,Lookup tables,1,0,llm_synthetic,train_only,services
+SYN-0224,,,,,12,19,The farm box reminder prints the server's calendar date. Format the stored delivery timestamp in the subscriber's saved zone.,Development,Date formatting,1,1,llm_synthetic,train_only,services
+SYN-0225,,,,,7,6,Have the reading challenge endpoint return the most recently joined group first.,Development,API ordering,1,0,llm_synthetic,train_only,services
+SYN-0226,,,,,11,14,Only change a saved radio station's edited timestamp when its name or stream address changes.,Development,Database writes,1,1,llm_synthetic,train_only,services
+SYN-0227,,,,,8,10,A locker address accepts a blank building name after trimming. Run the required-field check on the cleaned value.,Development,Field validation,1,1,llm_synthetic,train_only,services
+SYN-0228,,,,,14,12,Honor the existing “include retired” flag when building the equipment serial-number export.,Development,Export filters,1,0,llm_synthetic,train_only,services
+SYN-0229,,,,,10,7,Send both the short and full names already stored for a rail stop in the route detail response.,Development,API serialization,1,0,llm_synthetic,train_only,services
+SYN-0230,,,,,9,11,The orchard inventory parser treats its final newline as another tree. Skip rows where every field is empty.,Development,Flat-file import,1,1,llm_synthetic,train_only,services
+SYN-0231,,,,,12,12,"When a recipe has no cover attachment, use the shared cookbook cover in its printable package.",Development,Attachment handling,1,0,llm_synthetic,train_only,services
+SYN-0232,,,,,7,5,Receipt previews show a dollar sign on the footer even for euro invoices. Use the invoice currency's existing formatter.,Development,Pricing,1,0,llm_synthetic,train_only,services
+SYN-0233,,,,,14,21,Permit the contact preference to be cleared by an explicit null in a partial profile update. An omitted field should preserve it.,Development,Form intake,1,1,llm_synthetic,train_only,services
+SYN-0234,,,,,8,8,Suppress archived newsletters from the list of templates offered for a new issue.,Development,Query filters,1,0,llm_synthetic,train_only,services
+SYN-0235,,,,,11,15,Map the stock code printed on the reel to the same exact-match lookup used for the film canister code.,Development,Search aliases,1,1,llm_synthetic,train_only,services
+SYN-0236,,,,,13,10,Asking for tasting notes beyond the last page triggers a missing-record error. Return the empty-page response used by the other lists.,Development,API pagination,1,0,llm_synthetic,train_only,services
+SYN-0237,,,,,10,12,Trim the separator that appears after the final ingredient in the shopping list text attachment.,Development,Text export,1,1,llm_synthetic,train_only,services
+SYN-0238,,,,,7,8,Give the customer the offending column name when an expense row hits the existing missing-value check.,Development,Validation messages,1,1,llm_synthetic,train_only,services
+SYN-0239,,,,,12,9,Two survey answers may share a display label. Key the answer tally by the stored option ID.,Development,Duplicate handling,1,0,llm_synthetic,train_only,services
+SYN-0240,,,,,14,24,The rehearsal summary adds silent breaks to playing time. Sum only intervals tagged as rehearsals.,Development,Data aggregation,1,1,llm_synthetic,train_only,services
+SYN-0241,,,,,8,6,Leave the enclosure element out of an episode feed item when there is no audio attachment.,Development,Feed serialization,1,0,llm_synthetic,train_only,services
+SYN-0242,,,,,10,15,Skip thumbnail generation for the media service's existing “audio only” asset type.,Development,Queue handling,1,1,llm_synthetic,train_only,services
+SYN-0243,,,,,11,10,The courier import accepts 5 kg but misses 5kg. Permit the optional space in its weight parser.,Development,File parsing,1,0,llm_synthetic,train_only,services
+SYN-0244,,,,,9,13,Restrict available loom listings to looms from the requested studio as well as the requested room.,Development,Database filters,1,1,llm_synthetic,train_only,services
+SYN-0245,,,,,14,17,Put the project's stored billing code beside its name in the monthly time ledger PDF.,Development,Report formatting,1,1,llm_synthetic,train_only,services
+SYN-0246,,,,,6,5,Give the sample tea menu different stable IDs for the iced and hot versions of Sencha.,Development,Fixture data,1,0,llm_synthetic,train_only,services
+SYN-0247,,,,,10,10,Use the existing “order closed” error when a line item is added to a completed catering order.,Development,API contracts,1,0,llm_synthetic,train_only,services
+SYN-0248,,,,,12,16,"In downloaded scorecards, put a blank in the points cell for an unplayed hole and keep zero for a played hole.",Development,Data export,1,1,llm_synthetic,train_only,services
+SYN-0249,,,,,8,7,Mark a reading goal complete on equality as well as when the book count exceeds the target.,Development,Event handling,1,0,llm_synthetic,train_only,services
+SYN-0250,,,,,13,19,Editing a caption on the contact sheet currently renumbers its photographs. Restrict renumbering to changes in sequence.,Development,Database updates,1,1,llm_synthetic,train_only,services
+SYN-0251,,,,,10,8,The map poster download has a PDF filename but the generic binary media type. Set it from the existing export format entry.,Development,Content negotiation,1,0,llm_synthetic,train_only,services
+SYN-0252,,,,,9,14,Treat an uppercase or lowercase suffix on a registration plate as equivalent in the garage's local vehicle lookup.,Development,Input normalization,1,1,llm_synthetic,train_only,services
+SYN-0253,,,,,14,11,Include the supplier SKU in each rejected row of the existing catalog import preview.,Development,Import preview,1,0,llm_synthetic,train_only,services
+SYN-0254,,,,,8,9,Load the rehearsal reminder's reply address from the existing studio contact setting.,Development,Application settings,1,1,llm_synthetic,train_only,services
+SYN-0255,,,,,12,13,Use the attachment's original display name in the knitting pattern bundle index. Keep its stored file reference for lookup.,Development,File storage,1,1,llm_synthetic,train_only,services
+SYN-0256,,,,,7,7,The meal plan service rounds each ingredient before adding it. Round the combined quantity for the printed list.,Development,Totals,1,0,llm_synthetic,train_only,services
+SYN-0257,,,,,11,9,Include the stored “step-free access” flag alongside platform number in the station details query.,Development,Query projections,1,0,llm_synthetic,train_only,services
+SYN-0258,,,,,14,23,Skip expired allotment rentals when selecting recipients for plot inspection reminders.,Development,Recurring jobs,1,1,llm_synthetic,train_only,services
+SYN-0259,,,,,9,10,Accept an explicit zero minimum temperature on the cold-room configuration form's service endpoint.,Development,Data validation,1,1,llm_synthetic,train_only,services
+SYN-0260,,,,,12,8,Allow a returned loaner bike to go straight to inspection using the existing transition table.,Development,Status transitions,1,0,llm_synthetic,train_only,services
+SYN-0261,,,,,6,9,The supply partner calls a half case “HC”. Recognize that code in the current package-size translator.,Development,Data mapping,1,1,llm_synthetic,train_only,services
+SYN-0262,,,,,10,12,Do not render a section heading for staff announcements when today's staff digest has none.,Development,Digest emails,1,1,llm_synthetic,train_only,services
+SYN-0263,,,,,13,19,The pottery price upload compares existing glaze codes before trimming input. Normalize the code before checking for a match.,Development,Import deduplication,1,1,llm_synthetic,train_only,services
+SYN-0264,,,,,9,6,Make the photo attribution name optional when the license field is set to public domain.,Development,API input,1,0,llm_synthetic,train_only,services
+SYN-0265,,,,,12,12,Hand the selected paper tray from the label job payload to the existing print adapter.,Development,Local integration,1,0,llm_synthetic,train_only,services
+SYN-0266,,,,,8,11,Unlisted walking tours should remain retrievable by their known public slug through the tour detail endpoint.,Development,Database retrieval,1,1,llm_synthetic,train_only,services
+SYN-0267,,,,,14,26,Count a music lesson ending at the next lesson's start time as a valid back-to-back booking.,Development,Intervals,1,1,llm_synthetic,train_only,services
+SYN-0268,,,,,10,9,Use UTF-8 when writing the handoff text file for the sign shop's desktop cutter.,Development,Export encoding,1,0,llm_synthetic,train_only,services
+SYN-0269,,,,,9,8,Preserve blank lines within the body when the quote service trims surrounding whitespace from an excerpt.,Development,Text processing,1,0,llm_synthetic,train_only,services
+SYN-0270,,,,,11,14,Accept “family name” as an alternative to “surname” when matching the member upload's headers.,Development,Import aliases,1,1,llm_synthetic,train_only,services
+SYN-0271,,,,,13,12,Fetch one extra reading in the kiln history query to determine whether there is another page.,Development,Query limits,1,0,llm_synthetic,train_only,services
+SYN-0272,,,,,7,6,Use the saved collection title for a listening session with no custom title.,Development,Computed fields,1,0,llm_synthetic,train_only,services
+SYN-0273,,,,,14,20,Record the previous coordinator's identifier when a workshop switches coordinators. Use the existing workshop change event.,Development,Audit records,1,1,llm_synthetic,train_only,services
+SYN-0274,,,,,10,10,The catalogue accepts “mixed media” for framed pieces. Use the same material choices for unframed pieces.,Development,Catalog validation,1,0,llm_synthetic,train_only,services
+SYN-0275,,,,,20,26,Add a preview to the existing bus-stop upload that reports how many rows would create stops and how many would update them by stop code.,Development,Batch import,1,1,llm_synthetic,train_only,services
+SYN-0276,,,,,25,21,Backfill mat width for centered framed prints from half the difference between the outer and inner widths. Leave the field unset if either width is missing.,Development,Database migrations,1,0,llm_synthetic,train_only,services
+SYN-0277,,,,,15,12,"On split-tender receipts, list each recorded payment and its amount beneath the total.",Development,Receipt generation,1,0,llm_synthetic,train_only,services
+SYN-0278,,,,,30,43,"The food co-op gets delivery quantities by supplier SKU, but our receipt lines use product IDs. Compare them using the existing SKU mapping and report unmatched lines.",Development,Data reconciliation,1,1,llm_synthetic,train_only,services
+SYN-0279,,,,,18,23,Keep accepting the former colourCode property on palette creation while clients move to swatchCode. Prefer the new field if a client sends both.,Development,API versioning,1,1,llm_synthetic,train_only,services
+SYN-0280,,,,,25,18,A print job is marked ready for pickup as soon as the desktop helper queues it. Use the helper's existing completion event to trigger that status change.,Development,Local integration,1,0,llm_synthetic,train_only,services
+SYN-0281,,,,,20,25,"If one reading in a tide-gauge file has an invalid timestamp, keep the other readings and include the bad line number in the existing import result.",Development,Import error handling,1,1,llm_synthetic,train_only,services
+SYN-0282,,,,,15,19,The field-trip attendance report drops visits late on the selected final day. Align its range boundaries with the school's local dates.,Development,Date ranges,1,1,llm_synthetic,train_only,services
+SYN-0283,,,,,30,50,Canceling a partially collected seed order releases every packet. Release just the uncollected quantity using the recorded collections.,Development,Inventory accounting,1,1,llm_synthetic,train_only,services
+SYN-0284,,,,,22,20,"Produce a per-market subtotal from the stallholder ledger, with refunds deducted and a separate row for unassigned stalls.",Development,Aggregation,1,0,llm_synthetic,train_only,services
+SYN-0285,,,,,20,33,"When a listening journal is opened, load all referenced album titles with a single query and preserve the original entry order.",Development,Data retrieval,1,1,llm_synthetic,train_only,services
+SYN-0286,,,,,16,15,Expose an endpoint that lists the framing shop's supported glass types using the existing service and read-only route conventions.,Development,API design,1,0,llm_synthetic,train_only,services
+SYN-0287,,,,,25,24,Some suppliers need one line per garment size. Add that layout to the stock export alongside its current one-line-per-style layout.,Development,CSV export,1,0,llm_synthetic,train_only,services
+SYN-0288,,,,,18,17,"In the museum object's import worksheet, take the first nonempty inventory code from the new and legacy columns in that order.",Development,Spreadsheet import,1,0,llm_synthetic,train_only,services
+SYN-0289,,,,,30,37,Use the existing rehearsal ID to coalesce pending venue reminders for one rehearsal. The single reminder should use the latest saved venue when the worker runs.,Development,Queue processing,1,1,llm_synthetic,train_only,services
+SYN-0290,,,,,20,14,Show assignment and return entries together in a single chronological service response for a checked-out tool.,Development,Audit history,1,0,llm_synthetic,train_only,services
+SYN-0291,,,,,15,18,Put exact accession-number matches first in the archive search results while retaining the existing title ordering among the remaining hits.,Development,Search ranking,1,1,llm_synthetic,train_only,services
+SYN-0292,,,,,24,31,Return field paths for invalid coordinates in the uploaded route's waypoint array. The validator already identifies the failing array index.,Development,JSON validation,1,1,llm_synthetic,train_only,services
+SYN-0293,,,,,18,21,Let a librarian drop several accession files into the desktop import folder. Have the existing one-file intake process them in filename order.,Development,Filesystem import,1,1,llm_synthetic,train_only,services
+SYN-0294,,,,,30,25,Support moving a booked repair bench to a different free bench using the availability check already used for new appointments.,Development,Reservation handling,1,0,llm_synthetic,train_only,services
+SYN-0295,,,,,20,27,Start a new run in the meter log whenever the counter goes backwards. Keep runs that contain just one reading.,Development,Data processing,1,1,llm_synthetic,train_only,services
+SYN-0296,,,,,15,15,Include an image credit below each photo in the Markdown edition of a field guide when a credit is present.,Development,Content export,1,0,llm_synthetic,train_only,services
+SYN-0297,,,,,25,34,"Show sales for every staffed kiosk in the daily tally, including staffed kiosks with no transactions. Use the shift roster for the kiosk list.",Development,Reporting queries,1,1,llm_synthetic,train_only,services
+SYN-0298,,,,,22,17,Publish both the former and new shelf codes on a relocated book's existing event so the aisle display can update each shelf.,Development,Event serialization,1,0,llm_synthetic,train_only,services
+SYN-0299,,,,,30,48,Changing a ferry booking from a bicycle slot to a passenger slot should free the bicycle place and claim a passenger place together.,Development,Booking updates,1,1,llm_synthetic,train_only,services
+SYN-0300,,,,,18,20,Make the ceramics order importer recognize decimal-comma prices in its existing semicolon-delimited supplier format.,Development,Data import,1,1,llm_synthetic,train_only,services
+SYN-0301,,,,,20,18,Combine the maker and material filters on the craft catalog. A result must satisfy both whenever both are specified.,Development,API filters,1,0,llm_synthetic,train_only,services
+SYN-0302,,,,,15,22,Only mark a study group's attendance sheet submitted after each participant has a status. Include the missing participant IDs in the response.,Development,State transitions,1,1,llm_synthetic,train_only,services
+SYN-0303,,,,,25,25,Let a customer download their quilt templates together in the existing ZIP exporter. Include the pattern key printed on each template in its archive filename.,Development,File packaging,1,0,llm_synthetic,train_only,services
+SYN-0304,,,,,20,29,Save the last successful barcode scanner selection per packing station and use it as the initial choice for the next shipment.,Development,Persistent settings,1,1,llm_synthetic,train_only,services
+SYN-0305,,,,,30,41,Keep interludes in their saved positions when copying a concert program. The copy currently groups them after the tracks.,Development,Data restoration,1,1,llm_synthetic,train_only,services
+SYN-0306,,,,,16,12,Validate that the saved specimen unit matches the unit family of its measurement before adding a reading to a specimen.,Development,Service validation,1,0,llm_synthetic,train_only,services
+SYN-0307,,,,,25,19,Canceling a single rehearsal still leaves it in calendar subscriptions. Add the canceled occurrence from the scheduler's exceptions to the recurring event's exclusion dates.,Development,Calendar feeds,1,0,llm_synthetic,train_only,services
+SYN-0308,,,,,20,26,"Two local copies of the same recorded set may have different filenames. In the import preview, group the copies using their existing content hash.",Development,Deduplication,1,1,llm_synthetic,train_only,services
+SYN-0309,,,,,30,34,"Map item-level discounts into the invoice summary by tax rate, using the amounts already calculated for each line.",Development,Financial totals,1,1,llm_synthetic,train_only,services
+SYN-0310,,,,,45,62,Let the local film scanner resume an interrupted roll import after the last image that was saved. A resumed import must keep the original frame numbers.,Development,Batch recovery,1,1,llm_synthetic,train_only,services
+SYN-0311,,,,,60,48,The equipment service now stores service dates on maintenance records. Move each dated legacy note into its own record and preserve the original note text.,Development,Data migration,1,0,llm_synthetic,train_only,services
+SYN-0312,,,,,35,29,"How many reading goals are active, achieved or expired across this collection? Expose the counts using the same status rules as the goal detail response.",Development,Public API,1,0,llm_synthetic,train_only,services
+SYN-0313,,,,,75,104,"Create a reconciler for the makerspace's machine-use logs and booking ledger. Match on machine, operator and overlapping time, and report ambiguous matches for staff to review.",Development,Data processing,1,1,llm_synthetic,train_only,services
+SYN-0314,,,,,40,50,A rejected parcel manifest currently leaves parcels from its first rows on the route. Commit the route assignments together once every row passes validation.,Development,Import transactions,1,1,llm_synthetic,train_only,services
+SYN-0315,,,,,50,42,"Calculate the next available guided-tour slot for a party of a given size using the stored departures, capacity and confirmed bookings.",Development,Availability,1,0,llm_synthetic,train_only,services
+SYN-0316,,,,,60,78,Occasionally the gallery cataloger exits after creating an image derivative but before recording completion. Have a retry recognize a completed derivative and finish the catalog entry.,Development,Job retries,1,1,llm_synthetic,train_only,services
+SYN-0317,,,,,45,39,"Generate one PDF packing slip per pickup site from a combined food-box run, using the current slip template and pickup assignments.",Development,Report delivery,1,0,llm_synthetic,train_only,services
+SYN-0318,,,,,90,132,Record a stock transfer between two studio locations. Update both location balances together and store a single transfer record that links them.,Development,Inventory transfers,1,1,llm_synthetic,train_only,services
+SYN-0319,,,,,35,44,Extend the allotment tenant-history endpoint with plot swaps. A swap should appear under both plots with the related plot identified.,Development,Change tracking,1,1,llm_synthetic,train_only,services
+SYN-0320,,,,,60,60,The book club's annual recap repeats the votes query for each title. Replace it with a grouped read and preserve the ranking of tied titles.,Development,Database performance,1,0,llm_synthetic,train_only,services
+SYN-0321,,,,,45,68,"Add cursor pagination to the existing soil sample feed. Samples can share a collection timestamp, so use the stored sample ID as the second ordering field.",Development,API pagination,1,1,llm_synthetic,train_only,services
+SYN-0322,,,,,50,38,A local printer exports a folder of job tickets and a matching CSV index. Add an intake that attaches documents by job number and lists index rows whose files are missing.,Development,Local import,1,0,llm_synthetic,train_only,services
+SYN-0323,,,,,75,91,A rehearsal room can be reserved as one hall or two smaller rooms. Apply that relationship in the existing booking availability check.,Development,Scheduling,1,1,llm_synthetic,train_only,services
+SYN-0324,,,,,40,36,Extend the member data export with a chronological borrowing history spanning active loans and the separate returned-loans table.,Development,Data export,1,0,llm_synthetic,train_only,services
+SYN-0325,,,,,65,86,Build the server-side breakdown of class attendance by instructor. A co-taught class contributes its attendance once to each instructor who taught it.,Development,Data aggregation,1,1,llm_synthetic,train_only,services
+SYN-0326,,,,,35,33,Accept the print queue's job-finished callback in the shipping service. Match it to the saved print job and record completion even if the shipment has already closed.,Development,Local integration,1,0,llm_synthetic,train_only,services
+SYN-0327,,,,,80,113,"Support merging duplicate plant accessions in the greenhouse collection. Move their observations to the chosen accession, retaining each observation's original accession code.",Development,Data consolidation,1,1,llm_synthetic,train_only,services
+SYN-0328,,,,,45,52,Let a studio shift an entire series of lesson dates by a fixed number of days. Report conflicts against the target room before changing any lesson.,Development,Booking edits,1,1,llm_synthetic,train_only,services
+SYN-0329,,,,,60,47,Mirror approved trail maps into the ranger station's offline map directory using the existing export writer. Replace changed files and remove maps withdrawn from that collection.,Development,Local file sync,1,0,llm_synthetic,train_only,services
+SYN-0330,,,,,40,47,Apply a credit note to specific lines of a catering invoice and expose the adjustment beside each affected line in the existing invoice detail resource.,Development,Billing adjustments,1,1,llm_synthetic,train_only,services
+SYN-0331,,,,,75,58,"During a school roster refresh, preserve manually added choir members and deactivate absent imported members only for the same source roster.",Development,Import reconciliation,1,0,llm_synthetic,train_only,services
+SYN-0332,,,,,55,69,Create a combined gallery handout from the selected artworks in curator order. Use the existing label renderer and start a new page each time the room changes.,Development,Document generation,1,1,llm_synthetic,train_only,services
+SYN-0333,,,,,90,157,Two patrons can claim the final pottery wheel when requests arrive together. Make the availability check and booking write enforce the wheel limit under concurrent requests.,Development,Reservation consistency,1,1,llm_synthetic,train_only,services
+SYN-0334,,,,,50,54,Build a repeatable repair for old route sheets that point to retired stop codes. Apply the stored replacement mapping and report codes that have no successor.,Development,Data repair,1,1,llm_synthetic,train_only,services
+SYN-0335,,,,,1,2,Fix the spelling of 'certificate' in the keychain CLI's usage banner.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0336,,,,,3,4,Point the README's macOS install link at the arm64 package already listed on the releases page.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0337,,,,,2,2,Valid-name coverage is hiding under rejectsBlankName. Give that test a name that fits the input and assertion.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0338,,,,,3,2,Drop the unused Foundation import from the watch complication's color palette.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0339,,,,,4,6,"In the simulator instructions, replace the obsolete sample bundle ID with the one in the demo target.",Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0340,,,,,2,2,Keep the profiler's local flamegraph.svg out of Git.,Development,Build Tooling,1,0,llm_synthetic,train_only,tooling
+SYN-0341,,,,,3,4,Make the Gradle wrapper executable in the repository so the setup guide's first command works.,Development,Build Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0342,,,,,3,2,The pull request checks show ‘job2’ when Kotlin lint fails. Rename that check to ‘Kotlin lint’.,Development,CI,1,0,llm_synthetic,train_only,tooling
+SYN-0343,,,,,1,1,The --quiet example in the help footer has a single dash. Correct the example.,Development,CLI,1,0,llm_synthetic,train_only,tooling
+SYN-0344,,,,,3,3,Use import type for the sole type-only import in the extension host logger.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0345,,,,,5,8,Add the existing calendar fixture file to the iOS unit test target's Copy Bundle Resources list.,Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0346,,,,,4,3,The Android sample gives the application the placeholder label 'My Application'. Use Field Notes from its existing string resources.,Development,Android,1,0,llm_synthetic,train_only,tooling
+SYN-0347,,,,,3,2,Remove the debug print of the current puzzle seed from the Swift preview provider.,Development,iOS,1,0,llm_synthetic,train_only,tooling
+SYN-0348,,,,,2,3,Change the example test username from a real employee's name to a fictional one.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0349,,,,,1,2,Fix the missing backtick that swallows the next paragraph of the release checklist.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0350,,,,,3,2,The issue form looks like it requires a screen recording. Add '(optional)' to the label.,Development,Project Tooling,1,0,llm_synthetic,train_only,tooling
+SYN-0351,,,,,4,5,Make the snapshot-update script discoverable by adding its existing npm alias to the testing cheat sheet.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0352,,,,,2,2,Typo in the worker tests: the local retryBuget should read retryBudget.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0353,,,,,3,2,Put the Xcode scheme used by contributors first in the guide's three-scheme list.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0354,,,,,4,6,Add the checked-in scripts/license-audit command to the Makefile help output.,Development,Build Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0355,,,,,5,13,Switch the Android Studio screenshot-test run configuration from the retired demo module to the sample module.,Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0356,,,,,4,5,"In pytest.ini, register the existing usb_device marker so the test collection warning goes away.",Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0357,,,,,5,4,Mark the library's generated visitor source as linguist-generated in .gitattributes.,Development,Project Tooling,1,0,llm_synthetic,train_only,tooling
+SYN-0358,,,,,2,2,"Update the devcontainer display name to match the package's new name, 'Ledger Tools'.",Development,Dev Environment,1,0,llm_synthetic,train_only,tooling
+SYN-0359,,,,,3,4,Have the CLI print the documented lowercase spelling of 'no matches' in its empty-search message.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0360,,,,,3,2,Add a line break at the end of the desktop exporter's golden output file to match its string literal.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0361,,,,,5,9,Use the existing close-button accessibility label on the iOS example sheet's dismiss icon.,Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0362,,,,,2,2,Change the default log viewer file filter from *.logg to *.log in the developer launcher.,Development,Project Tooling,1,0,llm_synthetic,train_only,tooling
+SYN-0363,,,,,2,1,The SwiftPM package manifest still carries a TODO for a target we already shipped. Remove that comment.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0364,,,,,4,3,Put the required Ruby version from .ruby-version beside the bundle install step.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0365,,,,,5,6,A failed byte-order assertion just says 'values differ'. Include 'little-endian' in that assertion's message.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0366,,,,,3,2,Retire the unused TEST_PRODUCT_ID constant from the StoreKit mock.,Development,iOS,1,0,llm_synthetic,train_only,tooling
+SYN-0367,,,,,4,3,Mark the Makefile's doctor target as phony so a file named doctor cannot mask it.,Development,Build Tooling,1,0,llm_synthetic,train_only,tooling
+SYN-0368,,,,,4,5,"In the issue template's log excerpt field, use a fenced code block for the example.",Development,Project Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0369,,,,,4,4,The unit suite uses en_UK for British English. Switch the locale fixture to the supported en_GB code.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0370,,,,,3,4,The emulator launcher's help lists a Pixel 5; update the model name to match its checked-in Pixel 6 profile.,Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0371,,,,,3,2,"In the contributing guide's shell snippet, quote the path 'Test Assets' so it copies cleanly.",Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0372,,,,,5,6,Remove the duplicate normalize call on the same immutable path in the packaging task.,Development,Code Maintenance,1,1,llm_synthetic,train_only,tooling
+SYN-0373,,,,,2,1,Broken link in the contributor guide: the path to the nightly formatter workflow is missing its .yml suffix.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0374,,,,,5,4,Set the packaged developer console's default window title to the same name used in its menu.,Development,Project Tooling,1,0,llm_synthetic,train_only,tooling
+SYN-0375,,,,,8,7,Cover the trimPrefix helper when its input is exactly the prefix. There should be an empty string left.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0376,,,,,12,15,Teach bin/doctor to report the active Java version alongside the existing Gradle version.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0377,,,,,9,11,Running the documented Go test from the repository root can't find its package. Use the relative package path in the single-test example.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0378,,,,,10,4,"In the Android list preview, supply a second item with an especially long translated title.",Development,Android,1,0,llm_synthetic,train_only,tooling
+SYN-0379,,,,,7,6,Stop the iOS profile editor from auto-capitalizing the account handle field.,Development,iOS,1,0,llm_synthetic,train_only,tooling
+SYN-0380,,,,,12,14,"Add a short explanation of why the vendoring script pins the parser fork, using the linked upstream bug.",Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0381,,,,,14,28,Two local runs of the zip manifest test write to the same path in the checkout. Use the suite's per-test temporary directory.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0382,,,,,13,16,Move the project's three clang-format exclusions into the ignore file already consumed by the format check.,Development,Build Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0383,,,,,12,24,The spinner in our terminal progress helper stays visible after normal completion. Clear its line when finish() returns.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0384,,,,,10,9,Document the distinction between the two existing RELEASE_CHANNEL values in the packager guide.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0385,,,,,8,6,Make both sides of the 'items differ' test failure visible using the test library's sequence comparison assertion.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0386,,,,,11,9,Pass the already-resolved config directory into readTheme instead of computing it a second time.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0387,,,,,14,16,Have the stale-branch report sort equal-age branches by name so successive runs are comparable.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0388,,,,,9,6,Our Android note field should capitalize the start of each sentence. Keep its IME action set to Done.,Development,Android,1,0,llm_synthetic,train_only,tooling
+SYN-0389,,,,,7,8,Which Xcode scheme runs the extension tests? Add its name to the contributor guide.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0390,,,,,12,11,Add a job summary line linking to the coverage artifact that the unit workflow already uploads.,Development,CI,1,0,llm_synthetic,train_only,tooling
+SYN-0391,,,,,11,8,We treat ranges as half-open. Extend the intersection tests to two ranges that share only an endpoint.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0392,,,,,12,8,Delete the local tap() wrapper from the UI automation helper and have its two callers use the identical XCTest primitive.,Development,iOS,1,0,llm_synthetic,train_only,tooling
+SYN-0393,,,,,9,12,"Treat a missing argument to the workspace picker as a usage error, using its current argument parser.",Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0394,,,,,8,10,Use Cargo's locked mode when the Rust lint job resolves the workspace dependencies.,Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0395,,,,,13,17,Skip the Apple Pencil sample's hover test on the phone simulator using the device-family check already in the test bundle.,Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0396,,,,,12,10,Show a sample directory tree for one successful run of the fixture unpacker.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0397,,,,,10,7,Fold the two identical blank-line branches of the changelog parser into the existing early return.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0398,,,,,10,13,Include the repository license in the Python sdist using the existing manifest rules.,Development,Build Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0399,,,,,9,10,Check the parser's invalid-enum diagnostic against the option name so the test can distinguish adjacent arguments.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0400,,,,,8,7,Have the Android app info panel's build number read from BuildConfig.VERSION_CODE.,Development,Android,1,0,llm_synthetic,train_only,tooling
+SYN-0401,,,,,12,23,Carry the child process's exit code out of the local docs-preview launcher.,Development,Dev Environment,1,1,llm_synthetic,train_only,tooling
+SYN-0402,,,,,13,15,Replace the CLI lockfile cleaner's raw stack trace for a missing lockfile with the existing friendly error helper.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0403,,,,,11,13,"Add a troubleshooting entry for an Xcode build that picked the wrong developer directory, with the command that shows its selection.",Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0404,,,,,8,8,"In the integration-test workflow, include pull requests that change the shared fixture directory in the existing path filter.",Development,CI,1,0,llm_synthetic,train_only,tooling
+SYN-0405,,,,,9,6,Consolidate the identical date-format pattern used by the two macOS menu-bar labels into a private constant.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0406,,,,,7,11,"The Android fake scanner lives in the common debug build, but only the unit tests use it. Move it into the test source set.",Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0407,,,,,7,5,Make the test runner's list command recognize -h as an alias for its existing --help option.,Development,CLI,1,0,llm_synthetic,train_only,tooling
+SYN-0408,,,,,8,10,"In the watch target's French localization, add the supplied translation for the missing hydration reminder title.",Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0409,,,,,12,25,The debounce cancellation test still sleeps even though it has a test clock. Drive the clock explicitly.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0410,,,,,7,8,Set the formatter's pre-commit hook to run on .kts files as well as the existing .kt files.,Development,Project Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0411,,,,,13,17,"After the CI docs smoke job, git status shows generated HTML in the checkout. Give the renderer a temporary output directory.",Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0412,,,,,12,14,Give the pbcopy fallback example in the Unix setup guide a working Linux equivalent for Wayland.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0413,,,,,11,10,Split the two unrelated expectations in test_parse_octal into named examples using the suite's existing parametrization.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0414,,,,,10,13,Have the Android document picker include text/csv in the list of MIME types already accepted for import.,Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0415,,,,,6,5,A Swift helper catches an error just to throw it again. Simplify that path and update its stale comment.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0416,,,,,7,7,Let contributors run the license report using the same Gradle task referenced by CI. Add the invocation to the release guide.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0417,,,,,14,18,Listing three matching emulator targets prints 'Devices' three times. Group the results under one heading.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0418,,,,,9,9,Name the simulator video artifact with the matrix device name so parallel iOS test jobs use distinct names.,Development,CI,1,0,llm_synthetic,train_only,tooling
+SYN-0419,,,,,12,15,Add a small inline fixture for an escaped quote in a TOML string to the syntax-highlighting tests.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0420,,,,,13,12,"When a bundle disappears, its row in the package size report is blank. Reuse the report's 'removed' marker.",Development,Build Tooling,1,0,llm_synthetic,train_only,tooling
+SYN-0421,,,,,8,11,Show where the app keeps its exported traces in the Android debug-build instructions.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0422,,,,,7,6,The selectedTab property on the Swift preview model is only written in its initializer. Make it immutable.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0423,,,,,6,7,Pass the --color=never switch to the existing diff command in the build log scraper's CI job.,Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0424,,,,,13,20,"On Android, make the existing long-press debug-copy action announce the same confirmation as its toolbar counterpart.",Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0425,,,,,8,12,Exclude the sample bytecode fixture from the repository's end-of-file fixer hook.,Development,Project Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0426,,,,,14,13,"I can preview the first onboarding screen on iOS, but not the last. Add a preview for the final step.",Development,iOS,1,0,llm_synthetic,train_only,tooling
+SYN-0427,,,,,9,7,Cover an already-empty temporary folder in the cleanup command's unit suite.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0428,,,,,12,16,Resolve the Rust workspace root once in the cargo example generator and pass it to both existing template loaders.,Development,Code Maintenance,1,1,llm_synthetic,train_only,tooling
+SYN-0429,,,,,10,8,Include the path to the selected config in the verbose output of the local signing-profile inspector.,Development,CLI,1,0,llm_synthetic,train_only,tooling
+SYN-0430,,,,,12,16,Make the docs check fail when the existing example extractor reports an invalid fenced block.,Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0431,,,,,9,11,"Document the scheduler's timezone next to the sample cron entry, including which day's report a run produces.",Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0432,,,,,10,10,Use the Android test resources' zero-width barcode fixture in a decoder rejection test.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0433,,,,,14,29,Teach the preflight script to report an unreadable config file separately from a missing config file.,Development,Project Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0434,,,,,6,5,Give the xcresult upload step a distinct title so the two upload steps can be told apart in the run log.,Development,CI,1,0,llm_synthetic,train_only,tooling
+SYN-0435,,,,,10,10,Put the aarch64 linker override from the Makefile next to its example in the cross-build instructions.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0436,,,,,8,6,Cover hidden file names with no extension in the existing filename-splitting test table.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0437,,,,,12,11,Let Android Studio preview the loading branch of the existing Compose account card with a supplied sample state.,Development,Android,1,0,llm_synthetic,train_only,tooling
+SYN-0438,,,,,9,5,Make the inspect-config command write its deprecation message to stderr so stdout remains machine-readable.,Development,CLI,1,0,llm_synthetic,train_only,tooling
+SYN-0439,,,,,10,9,Use the standard Swift Result.map implementation in place of the hand-written success/error switch in the mock file loader.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0440,,,,,7,10,"On iPhone, tapping the decimal entry field in Settings opens the alphabetic keyboard. Request the decimal keypad.",Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0441,,,,,25,39,Cancel out of the Android document picker and the import button stays disabled. Restore the idle state and cover that callback.,Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0442,,,,,30,23,Add a --check mode to the existing generated-file formatter that reports changed paths and exits unsuccessfully when any file needs formatting.,Development,CLI,1,0,llm_synthetic,train_only,tooling
+SYN-0443,,,,,25,31,"Write a working contributor walkthrough for updating one screenshot fixture, from choosing the simulator through reviewing the resulting diff.",Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0444,,,,,20,16,Use a local seeded random generator in the sampling tests and verify that two runs with the same seed return the same sequence.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0445,,,,,18,12,Replace the three manual resource-bundle lookups in the Swift chart package with its existing Bundle.module helper.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0446,,,,,30,52,Group the native debug symbols with the matching Android release variant in the build's current output directory layout.,Development,Build Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0447,,,,,28,50,Shared URLs never reach the iOS extension's plain-text handler. Accept the URL item type and pass its string representation to that handler.,Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0448,,,,,16,22,Check that the spellchecker accepts product names when it reads the versioned project dictionary from a nested working directory.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0449,,,,,24,29,Move the repeated Node setup and dependency install steps for the lint and docs jobs into one local composite action.,Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0450,,,,,30,44,"In the watch demo's debug menu, let me choose a bundled alternate timeline for the complication preview.",Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0451,,,,,20,23,The codegen guide assumes you already have a clean checkout. Add a worked example for regenerating one interface while other tracked files are modified.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0452,,,,,22,19,"Support a '-' argument in the line-normalization CLI, reading stdin using its existing stream-based processor.",Development,CLI,1,0,llm_synthetic,train_only,tooling
+SYN-0453,,,,,20,28,Restore the Compose sort sheet's selected option after rotating the emulator. Keep the saved value local to the sheet.,Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0454,,,,,28,40,Make the snapshot harness choose the reference PNG by the configured scale and include the tried path when a reference is missing.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0455,,,,,25,21,"Use path objects end to end in the plugin manifest writer, including the unit tests that currently pass strings to its private helpers.",Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0456,,,,,20,30,"Pick up the SDK directory from local.properties in the emulator helper, preserving the existing environment variable override.",Development,Dev Environment,1,1,llm_synthetic,train_only,tooling
+SYN-0457,,,,,18,14,The release workflow can start its signing job before the archive checksum finishes. Make a successful checksum a dependency for signing and upload.,Development,CI,1,0,llm_synthetic,train_only,tooling
+SYN-0458,,,,,25,27,VoiceOver reads all five rating controls as 'star'. Include each star's position in its label and expose its selected state.,Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0459,,,,,30,32,"Write down how to add a new local-only Gradle build type, using the existing benchmark variant as the example and identifying the inherited settings.",Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0460,,,,,20,14,Cover nested unmatched brackets in the pretty printer and verify that its plain-text fallback keeps the original bytes.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0461,,,,,26,45,Make the CLI's tree display use its existing ASCII connectors when the current output encoding cannot represent box drawing characters.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0462,,,,,24,35,Extract the Compose test rule shared by the two note editor suites and retain each suite's initial navigation state.,Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0463,,,,,30,51,Bundle the monospace font resource in the macOS quick-look extension using the same source file as the host app and check it loads in the extension preview.,Development,Build Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0464,,,,,25,17,Provide a sample .env for running the thumbnail generator against the shipped test files and verify the documented command in a temporary checkout.,Development,Dev Environment,1,0,llm_synthetic,train_only,tooling
+SYN-0465,,,,,15,7,Give the command parser tests explicit cases for a bare -- delimiter followed by an option-looking filename.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0466,,,,,22,24,"Replace the three independent switches mapping enum values to log labels with the existing canonical formatter, preserving current display text.",Development,Code Maintenance,1,1,llm_synthetic,train_only,tooling
+SYN-0467,,,,,20,18,After reopening the Android debug channel picker every radio button is empty. Reflect the saved channel selection when the page opens.,Development,Android,1,0,llm_synthetic,train_only,tooling
+SYN-0468,,,,,16,21,Add the test runner's JUnit XML file as a downloadable artifact even when its assertion step fails.,Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0469,,,,,18,15,Document the tab and newline escaping rules of the fixture generator with a checked example of its input and emitted file.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0470,,,,,15,10,"Make the iOS feedback composer's subject line reflect the current debug environment, using the same environment label shown in Settings.",Development,iOS,1,0,llm_synthetic,train_only,tooling
+SYN-0471,,,,,55,40,Implement dry-run output for the CLI's rename operation by routing its existing rename list to a printer. Cover collisions and names with spaces.,Development,CLI,1,0,llm_synthetic,train_only,tooling
+SYN-0472,,,,,75,108,A scroll position saved by the Android book viewer is restored before the page list is populated. Restore it after the list arrives and add a rotation test.,Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0473,,,,,60,74,"Add a round-trip packaging check that builds a wheel, installs it in a clean virtual environment, and imports the public module without using the source checkout.",Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0474,,,,,40,46,"Search, export, and the severity menu each have a copy of the debug log severity filter. Give them one predicate with an explicit option for handling unrecognized levels.",Development,Code Maintenance,1,1,llm_synthetic,train_only,tooling
+SYN-0475,,,,,90,132,"On iPad, my unsaved measurement disappears when I close the sidebar. Preserve the inspector’s draft across that layout change and cover it with a regression test.",Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0476,,,,,65,51,"Write a first-run guide for the local emulator harness. Walk through creating a device, loading the bundled scene, exercising an input, and finding the run log using a fresh profile.",Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0477,,,,,45,22,The binary framing tests currently feed one complete frame at a time. Add split-read cases for every header boundary and one case with a complete frame followed by a partial one.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0478,,,,,45,53,Make the local release-note generator take an explicit base tag and validate it using the existing Git wrapper. Preserve the automatic selection when no tag is passed.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0479,,,,,55,80,Documentation-only PRs still build all the demo images. Skip the image build for those changes and keep the existing required check reporting a result.,Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0480,,,,,80,96,"In the Android share activity, handle a batch of local photos using the existing single-photo ingestion routine and display the number accepted.",Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0481,,,,,65,72,Replace the iOS UI test suite's hard-coded test account with a launch argument read by the existing test-only session provider. Check that ordinary launches still follow the normal sign-in path.,Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0482,,,,,75,68,"Publish a contributor example for adding a Rust subcommand. Follow an existing small subcommand through registration, help output, and its command-line test, and exercise the example.",Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0483,,,,,60,60,"Have the generated-code verification task compare a staged temporary output tree with the committed tree, detecting missing files as well as changed files.",Development,Build Tooling,1,0,llm_synthetic,train_only,tooling
+SYN-0484,,,,,40,39,Test that the audiobook queue retains its current chapter when earlier chapters are removed. Drive the real queue model with the suite's fake playback clock.,Development,Testing,1,0,llm_synthetic,train_only,tooling
+SYN-0485,,,,,85,116,Turn the simulator log slicer into a streaming reader so it can process a large trace while retaining just the matching blocks. Check results against its fixture corpus.,Development,CLI,1,1,llm_synthetic,train_only,tooling
+SYN-0486,,,,,50,29,Consolidate the two test targets' fake clipboard stores into their shared test support module while keeping platform-specific setup at the call sites.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0487,,,,,45,60,Wire the iOS sample's keyboard shortcut for 'next page' to its current page action and disable the command when the last page is visible. Check with a hardware keyboard or simulator.,Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0488,,,,,60,92,Add a second Android instrumentation-test shard using the runner's built-in shard arguments and collect both XML reports under distinct artifact names.,Development,CI,1,1,llm_synthetic,train_only,tooling
+SYN-0489,,,,,70,88,Document recovery from an interrupted asset-catalog generation run. Recreate the interruption locally and confirm the guide preserves hand-edited assets.,Development,Documentation,1,1,llm_synthetic,train_only,tooling
+SYN-0490,,,,,50,67,"If I undo a multi-item reorder, the playlist should restore both order and selection. Exercise the whole interaction in a deterministic editor test.",Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0491,,,,,70,70,"Teach the APK inspection tool to compare the uncompressed sizes of entries in two local APKs and print the largest increases, including newly added entries.",Development,CLI,1,0,llm_synthetic,train_only,tooling
+SYN-0492,,,,,45,35,"Start an attachment caption in the Android editor, open the system file chooser, then return. Keep what was typed using the editor's draft state holder.",Development,Android,1,0,llm_synthetic,train_only,tooling
+SYN-0493,,,,,90,119,Add a build task that assembles the source distro twice from separate directories and reports the names of differing archive members.,Development,Build Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0494,,,,,35,27,Make the deadline formatter accept an injected clock and switch the extension's unit tests to it. Preserve the default behavior for production callers.,Development,Code Maintenance,1,0,llm_synthetic,train_only,tooling
+SYN-0495,,,,,65,101,Cover restoration of two saved iOS window scenes with different selected projects using the scene delegate's existing test seam.,Development,iOS,1,1,llm_synthetic,train_only,tooling
+SYN-0496,,,,,45,33,Combine the repo's separate descriptions of a local docs preview into one verified workflow that also covers editing the theme and refreshing a generated example.,Development,Documentation,1,0,llm_synthetic,train_only,tooling
+SYN-0497,,,,,55,70,Add a regression test for a file-watcher burst that updates and then deletes the same file before the index flush. Use the fake event source and check the final index.,Development,Testing,1,1,llm_synthetic,train_only,tooling
+SYN-0498,,,,,50,64,"Let the Android sample's debug settings export its current feature overrides as text through the native share sheet, omitting overrides at their defaults.",Development,Android,1,1,llm_synthetic,train_only,tooling
+SYN-0499,,,,,75,86,Preserve executable bits when the cross-platform fixture bundler builds a tarball on macOS and Linux. Inspect the resulting archive in a test on both existing CI runners.,Development,Build Tooling,1,1,llm_synthetic,train_only,tooling
+SYN-0500,,,,,80,73,"Replace the unit test suite's global mutable output directory with per-test directories in the three suites that still share it, then verify parallel runs no longer contend for the same file.",Development,Testing,1,0,llm_synthetic,train_only,tooling

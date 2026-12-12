@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}New task · DevEstimate{% endblock %}
+{% block workspace_class %}workspace-new{% endblock %}
+{# The server uses the hidden token to recognize retries of the same submission.
+   The numeric field works alone. new-task.js enables its preset buttons. -#}
+{% block content %}
+<h1>New task</h1>
+<form class="card new-task-form" id="new-task" data-pending-label="Checking task…" method="post" action="{{ url_for('predict') }}">
+  <input type="hidden" name="token" value="{{ token }}">
+  <div class="form-field">
+    <label for="description">Software task</label>
+    <textarea id="description" name="description" rows="4" required maxlength="1000"
+              {% if invalid_field == 'description' %}aria-invalid="true" aria-describedby="description-error" autofocus{% else %}aria-describedby="task-privacy"{% endif %}
+              placeholder="Example: Fix account settings that reset after refresh.">{{ description|default('') }}</textarea>
+    {% if invalid_field == 'description' %}
+    <div class="field-error" id="description-error" role="alert">
+      <p>{{ error }}</p>
+      {% if suggestion %}<p class="task-suggestion"><strong>Try this</strong> {{ suggestion }}</p>{% endif %}
+    </div>
+    {% endif %}
+    <p class="task-privacy muted" id="task-privacy">DevEstimate sends your description to OpenAI to check whether it describes software work. Your estimate and history stay on this device during the check.</p>
+  </div>
+  <div class="form-field">
+    <label for="estimate">Your estimate</label>
+    <div class="estimate-row">
+      <div class="unit-input">
+        <input id="estimate" name="estimate" type="number" inputmode="decimal" step="any" required
+               min="0" max="10000000" aria-describedby="estimate-unit{% if invalid_field == 'estimate' %} estimate-error{% endif %}"
+               {% if invalid_field == 'estimate' %}aria-invalid="true" autofocus{% endif %} value="{{ estimate|default('') }}">
+        <span id="estimate-unit">min</span>
+      </div>
+      <div class="presets" role="group" aria-label="Quick estimates" hidden>
+        {% for m in (15, 30, 45, 60) %}
+        <button type="button" data-minutes="{{ m }}" aria-label="{{ m }} minutes" aria-pressed="false">{{ m }}m</button>
+        {% endfor %}
+      </div>
+    </div>
+    {% if invalid_field == 'estimate' %}<p class="field-error" id="estimate-error" role="alert">{{ error }}</p>{% endif %}
+  </div>
+  <div class="form-actions">
+    <button type="submit" class="button button-primary" aria-keyshortcuts="Meta+Enter Control+Enter"><span data-submit-label>Get prediction</span><span class="arrow" aria-hidden="true">→</span></button>
+  </div>
+</form>
+<script src="{{ url_for('static', filename='new-task.js') }}" defer></script>
+{% endblock %}

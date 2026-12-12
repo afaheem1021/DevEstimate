@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}History · DevEstimate{% endblock %}
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='history.css') }}">
+{% endblock %}
+{% block content %}
+<div class="history-screen">
+  <div class="history-heading">
+    <h1>Task history</h1>
+    {# The counts cover the whole log. Each filter link asks Flask for the matching rows. -#}
+    <nav class="history-filters" aria-label="Task status">
+      {% for choice, label in [('all', 'All'), ('completed', 'Completed'), ('in-progress', 'In progress')] %}
+      <a href="{{ url_for('history') if choice == 'all' else url_for('history', status=choice) }}"
+         {% if choice == status %}aria-current="page"{% endif %}>
+        {{ label }} <span>({{ counts[choice] }})</span>
+      </a>
+      {% endfor %}
+    </nav>
+  </div>
+
+  {% if tasks %}
+  <div class="card history-list">
+    <table class="tasks-table" aria-label="Task history" role="table">
+      <thead role="rowgroup">
+        <tr role="row">
+          {% for heading in ['Task', 'Your estimate', 'Predicted time', 'Overrun chance', 'Actual', 'Outcome', 'Actions'] %}
+          <th scope="col" role="columnheader">{{ heading }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody role="rowgroup">
+        {% for task in tasks %}
+        <tr role="row">
+          <th scope="row" role="rowheader" class="history-task">
+            <a href="{{ url_for('detail', task_id=task.id) }}">{{ task.description }}</a>
+          </th>
+          <td role="cell"><span class="mobile-field" aria-hidden="true">Your estimate</span>{{ (task.estimate|recorded_minutes ~ ' min') if task.estimate is not none else '—' }}</td>
+          <td role="cell"><span class="mobile-field" aria-hidden="true">Predicted</span>{{ (task.personal_minutes|minutes ~ ' min') if task.personal_minutes is not none else '—' }}</td>
+          <td role="cell"><span class="mobile-field" aria-hidden="true">Overrun chance</span>{{ '%.1f%%'|format(task.prediction * 100) }}</td>
+          <td role="cell" data-field="actual"><span class="mobile-field" aria-hidden="true">Actual</span>{{ (task.actual|recorded_minutes ~ ' min') if task.actual is not none else '—' }}</td>
+          <td class="history-outcome" role="cell">
+            <span class="mobile-field" aria-hidden="true">Outcome</span>
+            {# Outcome compares recorded work time with the developer’s original estimate.
+               A completed legacy task can lack an estimate, so its outcome can only say Completed. -#}
+            {% if task.actual is none %}
+            <span class="outcome">In progress</span>
+            {% elif task.estimate is none %}
+            <span class="outcome">Completed</span>
+            {% elif task.actual == task.estimate %}
+            <span class="outcome on-time">On estimate</span>
+            {% elif task.actual > task.estimate %}
+            <span class="outcome over-time">{{ (task.actual - task.estimate)|delta_minutes }} min over</span>
+            {% else %}
+            <span class="outcome on-time">{{ (task.estimate - task.actual)|delta_minutes }} min under</span>
+            {% endif %}
+          </td>
+          <td class="history-delete" role="cell">
+            <a class="delete-link" href="{{ url_for('delete_task', task_id=task.id, status=status, origin='history') }}"
+               aria-label="Delete {{ task.description }}">Delete</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <section class="card history-empty">
+    {% if counts.all %}
+    <h2>{{ 'No completed tasks' if status == 'completed' else 'No tasks in progress' }}</h2>
+    <a class="button button-secondary" href="{{ url_for('history') }}">View all tasks</a>
+    {% else %}
+    <h2>No tasks yet</h2>
+    <a class="button" href="{{ url_for('home') }}">Create a task</a>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  <section class="card history-personal" aria-labelledby="personal-heading">
+    <div>
+      <h2 id="personal-heading">Personal model</h2>
+      <p class="muted">{{ using }} {{ 'task' if using == 1 else 'tasks' }} included · {{ waiting }} waiting for retraining</p>
+    </div>
+    <form method="post" action="{{ url_for('retrain') }}">
+      <button class="button button-secondary" type="submit">Retrain on my tasks</button>
+    </form>
+  </section>
+</div>
+{% endblock %}

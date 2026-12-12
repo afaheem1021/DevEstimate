@@ -1,0 +1,260 @@
+/* History filters link to server-rendered views. aria-current marks the active filter. */
+.history-heading,
+.history-personal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.history-heading {
+  margin-bottom: clamp(22px, 3vw, 36px);
+}
+
+.history-heading h1,
+.history-personal h2,
+.history-empty h2 {
+  margin: 0;
+}
+
+.history-filters {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  width: fit-content;
+  gap: 3px;
+  padding: 4px;
+  border: 1px solid #dbe3ea;
+  border-radius: 24px;
+  background: white;
+}
+
+.history-filters a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  color: #40536a;
+  text-decoration: none;
+  font-size: .875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.history-filters a:hover {
+  background: #f1f5f8;
+}
+
+.history-filters [aria-current="page"] {
+  background: #076249;
+  color: white;
+}
+
+.history-filters [aria-current="page"]:hover {
+  background: #09543f;
+}
+
+.history-list {
+  padding: 0;
+  overflow: hidden;
+}
+
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.tasks-table thead {
+  background: #f0f4f8;
+  color: #475971;
+  font-size: .84rem;
+}
+
+.tasks-table th, .tasks-table td {
+  padding: 17px 14px;
+  border-bottom: 1px solid #e1e8ee;
+}
+
+.tasks-table thead th {
+  font-weight: 600;
+}
+
+.tasks-table tr > :first-child {
+  padding-left: 23px;
+  text-align: left;
+}
+
+.tasks-table tr > :last-child {
+  padding-right: 23px;
+}
+
+.tasks-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.tasks-table tbody tr:focus-within,
+.tasks-table tbody tr:hover {
+  background: #f7fafb;
+}
+
+.history-task {
+  width: 38%;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+
+/* Limit long descriptions in the list. Each link opens the full saved task. */
+.history-task a {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  color: #192b3b;
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+.history-task a:hover, .history-task a:focus-visible {
+  color: #076249;
+  text-decoration: underline;
+}
+
+.tasks-table td {
+  color: #43536b;
+  font-size: .875rem;
+  white-space: nowrap;
+}
+
+.outcome {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 4px 10px;
+  color: #455771;
+  background: #edf2f7;
+  font-weight: 600;
+  font-size: .8rem;
+}
+
+.outcome.on-time {
+  color: #155c47;
+  background: #e3f4ea;
+}
+
+.outcome.over-time {
+  color: #875016;
+  background: #fff0c7;
+}
+
+/* The table headings label these values on desktop. Cards display the field names again. */
+.mobile-field {
+  display: none;
+}
+
+.history-personal {
+  margin-top: 22px;
+  padding: 21px 24px;
+}
+
+.history-personal h2, .history-empty h2 {
+  font-size: 1.05rem;
+}
+
+.history-personal p {
+  margin: 4px 0 0;
+}
+
+.history-empty {
+  display: grid;
+  justify-items: center;
+  gap: 15px;
+  padding: 40px 20px;
+}
+
+/* Lay out each existing table row as a card. Keep column headings available to screen readers. */
+@media (max-width: 960px) {
+  .history-list {
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .tasks-table,
+  .tasks-table tbody {
+    display: block;
+  }
+
+  .tasks-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .tasks-table tbody {
+    display: grid;
+    gap: 12px;
+  }
+
+  .tasks-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: 14px 8px;
+    padding: 16px;
+    border: 1px solid #dbe3ea;
+    border-radius: 14px;
+    background: white;
+    text-align: left;
+  }
+
+  .tasks-table tbody tr > *,
+  .tasks-table tbody tr > :first-child,
+  .tasks-table tbody tr > :last-child {
+    width: auto;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+
+  .history-task {
+    grid-column: 1 / -1;
+  }
+
+  .history-outcome { grid-column: 1 / -2; align-self: center; }
+  .history-delete { justify-self: end; }
+
+  .history-outcome .mobile-field {
+    display: inline;
+    margin-right: 8px;
+  }
+
+  .mobile-field {
+    display: block;
+    margin-bottom: 3px;
+    color: #536178;
+    font-size: .75rem;
+    font-weight: 550;
+  }
+
+  .tasks-table td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 540px) {
+  .tasks-table tbody tr {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .history-filters a {
+    padding: 8px 9px;
+    font-size: .8rem;
+  }
+}
